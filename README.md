@@ -34,6 +34,9 @@ Complete the guides in order:
 
 Every exercise has instructions for both VS Code and the GitHub Copilot app.
 
+> [!TIP]
+> **Which model should I use?** We recommend trying the frontier models from Anthropic (Claude) and OpenAI (GPT). Model names change often, so choose the latest one available in your model picker. Feel free to compare how different models handle the same prompt.
+
 > [!NOTE]
 > Both paths install the same tools: the Esri MCP server for developer documentation, the Esri developer agent skills, Matt Pocock's skills, and Val's skills. They install **globally**, so you only set them up once per computer, not once per exercise.
 

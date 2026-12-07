@@ -129,7 +129,7 @@ At the start of each exercise:
 2. Select **Agent** mode when you want Copilot to inspect files, edit the project, or run commands.
    ![Copilot agent mode](../docs/assets/copilot-agent-mode.png)
 
-3. Next to Agent, click the model picker and select either **GPT-5.6 Sol** or **Claude Opus 5** as the model.
+3. Next to Agent, click the model picker and select a frontier Claude or OpenAI model.
    ![The model picker in the Copilot Chat panel](../docs/assets/copilot-models.png)
 
 When Agent mode requests permission or proposes edits, follow the **Review actions before approving them** and **Review file changes** notes above.

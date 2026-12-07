@@ -90,7 +90,7 @@ You installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Va
 
 1. In **Copilot Chat**, select **New Chat** (`+`).
 
-2. Ensure you are on "Agent" mode and select either **GPT-5.6 Sol** or **Claude Opus 5** for the model.
+2. Ensure you are on "Agent" mode and select a frontier Claude or OpenAI model.
 
 ### In the GitHub Copilot app
 
@@ -100,7 +100,7 @@ You installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Va
    - **Environment:** **This computer**
    - **Workspace:** **Current checkout**
    - **Mode:** **Interactive**
-   - **Model:** **GPT-5.6 Sol** or **Claude Opus 5**
+   - **Model:** a frontier Claude or OpenAI model
    - **Tool permissions:** **Ask every time** (click the mode and hover over **Tool permissions**)
 
 ### Run the setup skill
@@ -175,7 +175,7 @@ Write all code and files for this project only inside the `exercise-01-python/` 
 
 ## OPTIONAL - Step 6 - Re-run with a different model
 
-Using the same skill, and same prompt, re-run Step 4. But this time, choose the other model: **Claude Opus 5** or **GPT-5.6 Sol**. Note the differences in the design and implementation.
+Using the same skill, and same prompt, re-run Step 4. But this time, choose a frontier model from the other provider (Claude or OpenAI). Note the differences in the design and implementation.
 
 ### Questions to consider
 

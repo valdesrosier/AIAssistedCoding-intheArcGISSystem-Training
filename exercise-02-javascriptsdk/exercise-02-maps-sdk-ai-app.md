@@ -33,11 +33,11 @@ We'll design it first using `/grill-with-docs`, then build it.
 
 ### In VS Code
 
-1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure you are on "Agent" mode and your model is set to either **GPT-5.6 Sol** or **Claude Opus 5**.
+1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure you are on "Agent" mode and your model is set to a frontier Claude or OpenAI model.
 
 ### In the GitHub Copilot app
 
-1. Click **+** next to **Sessions** and start a session in your training repository with **This computer**, **Current checkout**, **Interactive** mode, and either **GPT-5.6 Sol** or **Claude Opus 5**. Keep tool permissions on **Ask every time**.
+1. Click **+** next to **Sessions** and start a session in your training repository with **This computer**, **Current checkout**, **Interactive** mode, and a frontier Claude or OpenAI model. Keep tool permissions on **Ask every time**.
 
 ### Run the design interview
 
@@ -79,11 +79,11 @@ Write all code and files for this project only inside the `exercise-02-javascrip
 
 ### In VS Code
 
-1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure you are on "Agent" mode and your model is set to either **GPT-5.6 Sol** or **Claude Opus 5**.
+1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure you are on "Agent" mode and your model is set to a frontier Claude or OpenAI model.
 
 ### In the GitHub Copilot app
 
-1. Click **+** next to **Sessions** and start a session in your training repository with **This computer**, **Current checkout**, **Interactive** mode, and either **GPT-5.6 Sol** or **Claude Opus 5**. Keep tool permissions on **Ask every time**.
+1. Click **+** next to **Sessions** and start a session in your training repository with **This computer**, **Current checkout**, **Interactive** mode, and a frontier Claude or OpenAI model. Keep tool permissions on **Ask every time**.
 
 ### Run the design interview
 

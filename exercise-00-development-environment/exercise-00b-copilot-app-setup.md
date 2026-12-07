@@ -111,7 +111,7 @@ At the start of each exercise:
    | **Environment** | **This computer**                       | The exercises use files, Node.js, and local web servers on your computer.                                |
    | **Workspace**   | **Current checkout**                    | Copilot edits your training repository folder directly. **New worktree** creates a separate copy.        |
    | **Mode**        | **Interactive**                         | You and Copilot work together. Use **Plan** when you want Copilot to plan before it changes files.       |
-   | **Model**       | **GPT-5.6 Sol** or **Claude Opus 5**    | These are the models we use in the workshop.                                                             |
+   | **Model**       | A frontier Claude or OpenAI model       | We recommend the latest frontier models from Anthropic (Claude) and OpenAI.                              |
 
 4. Click the mode, hover over **Tool permissions**, and select **Ask every time**. This lets you review each action while you learn.
 
@@ -121,8 +121,8 @@ At the start of each exercise:
 <!--
 SCREENSHOT TODO: New session options in the Copilot app
 File: docs/assets/copilot-app-new-session.png
-Capture: Show a new session with the training repository selected under Start session in, and the Environment, Workspace, mode, and model dropdowns below the prompt box set to This computer, Current checkout, Interactive, and GPT-5.6 Sol.
-Alt text: A new session in the GitHub Copilot app with This computer, Current checkout, Interactive, and GPT-5.6 Sol selected.
+Capture: Show a new session with the training repository selected under Start session in, and the Environment, Workspace, mode, and model dropdowns below the prompt box set to This computer, Current checkout, Interactive, and a frontier Claude or OpenAI model.
+Alt text: A new session in the GitHub Copilot app with This computer, Current checkout, Interactive, and a frontier Claude or OpenAI model selected.
 -->
 
 [Back to Quick links](#quick-links)

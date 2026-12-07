@@ -237,7 +237,7 @@ Complete this step once so that the Copilot app keeps the Esri and Matt Pocock p
    | Environment      | **This computer**                                                                            |
    | Workspace        | **Current checkout**. This keeps Copilot's changes in your training repository folder.       |
    | Mode             | **Interactive**                                                                              |
-   | Model            | **GPT-5.6 Sol** or **Claude Opus 5**                                                         |
+   | Model            | A frontier Claude or OpenAI model                                                            |
    | Tool permissions | **Ask every time**. You approve each action, which is the best way to learn what Copilot does. |
 
 4. Copy this prompt from Esri's setup guide into the prompt box and send it. Approve any requests to use tools.

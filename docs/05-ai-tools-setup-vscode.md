@@ -214,7 +214,7 @@ VS Code checks the plugins you installed from source for updates automatically w
 
 1. Close and reopen VS Code so it loads the new plugins and skills.
 2. Open **Copilot Chat** and select **New Chat** (`+`).
-3. Make sure you are in **Agent** mode and select either **GPT-5.6 Sol** or **Claude Opus 5** as the model.
+3. Make sure you are in **Agent** mode and select a frontier Claude or OpenAI model.
 4. Copy this prompt from Esri's setup guide into Chat and send it. Approve any requests to use tools.
 
    ```text

@@ -59,13 +59,13 @@ Even though this is a new folder, you don't need to install anything. The skills
 
 1. In **Copilot Chat**, select **New Chat** (`+`).
 
-2. Ensure you are on "Agent" mode and select either **GPT-5.6 Sol** or **Claude Opus 5** for the model.
+2. Ensure you are on "Agent" mode and select a frontier Claude or OpenAI model.
 
 ### In the GitHub Copilot app
 
 1. Click **+** next to **Sessions** and start a session in your Experience Builder folder with **This computer**, **Current checkout**, and **Interactive** mode.
 
-2. Select either **GPT-5.6 Sol** or **Claude Opus 5** for the model. Keep tool permissions on **Ask every time**.
+2. Select a frontier Claude or OpenAI model. Keep tool permissions on **Ask every time**.
 
 ### Run the setup skill
 
