@@ -22,7 +22,7 @@ A quick note on versioning ([Experience Builder release and version table](https
 
 The developer edition of Experience Builder requires a Client ID to connect to ArcGIS Online or ArcGIS Enterprise. This is a unique identifier that allows the developer edition of Experience Builder to authenticate with your ArcGIS account and access the necessary resources.
 
-1. Log into the ArcGIS Online or ArcGIS Enterprise organization that you'd like to use for this workshop. We will not go through deploying the widget on ArcGIS Enterprise, so these credentials will just serve to give you access to your existing Experience Builder apps, and either an ArcGIS Online or Enterprise organization will work.
+1. Log into the ArcGIS Online or ArcGIS Enterprise organization that you'd like to use for this workshop. We will not go through deploying the widget on ArcGIS Enterprise, so these credentials will just serve to give you access to your existing Experience Builder apps, and either an ArcGIS Online or Enterprise organization will work. If you have an Esri Federal account, you can use it. If you don't have an ArcGIS account, sign up for a free [ArcGIS Online trial](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial).
 
 2. In the New Item dialog box, select Application.
 

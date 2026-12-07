@@ -16,6 +16,24 @@ We'll design it first using `/grill-with-docs`, then build it.
 > [!NOTE]
 > These prompts ask Copilot to use the **Esri developer agent skills** and the **Esri MCP server for developer documentation** first, with Val's `js-sdk` skill as a supplement. You set these up in pre-work [Guide 05](../docs/05-ai-tools-setup-vscode.md) or [Guide 06](../docs/06-ai-tools-setup-copilot-app.md). For how they compare, see [How Val's skills differ from Esri's skills](../docs/04-arcgis-agentic-developer-toolkit.md#how-vals-skills-differ-from-esris-skills).
 
+## Before you start — Get your ArcGIS sign-in
+
+Both workflows build an app that signs you in to ArcGIS Online through an OAuth **Client ID**. The Client ID in the prompts belongs to the Esri Federal organization, so it works for anyone with an Esri Federal account. Use the option that matches you.
+
+| Your account                                                                                                    | Sign in with                            | Client ID                                                                                                 |
+| --------------------------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **You have** an [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html) account       | Your Esri Federal ArcGIS Online account | Use the Client ID already in the prompts: `AzFiycVu64TjjLrG`.                                             |
+| **You don't have** an Esri Federal account                                                                      | Your own ArcGIS Online account          | Create your own Client ID with [pre-work Guide 08](../docs/08-create-arcgis-online-oauth-application.md). |
+
+If you don't have an Esri Federal account:
+
+1. Use an ArcGIS Online account that can create content. If you don't have one, sign up for a free [ArcGIS Online trial](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial).
+2. Follow [Guide 08: Create an OAuth application in ArcGIS Online](../docs/08-create-arcgis-online-oauth-application.md) and copy your **Client ID**.
+3. In the Step 1a or Step 1b prompt, replace `AzFiycVu64TjjLrG` with your Client ID before you send it.
+
+> [!NOTE]
+> The web map in the Step 1b prompt and the Living Atlas layers are shared publicly, so any ArcGIS Online account can open them.
+
 > [!IMPORTANT]
 > **Review Copilot's changes after each response.**
 >
@@ -29,7 +47,7 @@ We'll design it first using `/grill-with-docs`, then build it.
 ## Step 1a — The prompt - beginner workflow
 
 > [!IMPORTANT]
-> The prompt below uses a Client ID that requires an ArcGIS Online account in the [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html). If you don't have one, follow [pre-work guide 08](../docs/08-create-arcgis-online-oauth-application.md) to create your own OAuth application in any ArcGIS Online org to use instead.
+> **No Esri Federal account?** Replace `AzFiycVu64TjjLrG` in the prompt below with your own Client ID. See [Before you start](#before-you-start--get-your-arcgis-sign-in).
 
 ### In VS Code
 
@@ -75,7 +93,7 @@ Write all code and files for this project only inside the `exercise-02-javascrip
 ## Step 1b — The prompt - advanced workflow
 
 > [!IMPORTANT]
-> The prompt below uses a Client ID that requires an ArcGIS Online account in the [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html). If you don't have one, follow [pre-work guide 08](../docs/08-create-arcgis-online-oauth-application.md) to create your own OAuth application in any ArcGIS Online org to use instead.
+> **No Esri Federal account?** Replace `AzFiycVu64TjjLrG` in the prompt below with your own Client ID. See [Before you start](#before-you-start--get-your-arcgis-sign-in).
 
 ### In VS Code
 
@@ -148,7 +166,7 @@ Because the agent designs the app during the interview, the exact run command de
    - **In VS Code:** run the commands in **Terminal → New Terminal**, then open the address in your browser.
    - **In the GitHub Copilot app:** run the commands in the session's terminal panel, or ask Copilot to run them and approve the request. Open the address in the browser panel or in your web browser. If sign-in does not complete in the browser panel, use your web browser instead.
 
-3. **Sign in** with your ArcGIS Online named account associated with the Client ID you provided when the app prompts you (if you used the included Client ID, this will be your Esri Federal login). If you used the provided Client ID, this will be your Esri Federal login.
+3. **Sign in** when the app prompts you. If you used the provided Client ID, sign in with your Esri Federal account. Otherwise, sign in with the ArcGIS Online account you used to create your own Client ID.
 
 4. Explore the app:
 
@@ -187,7 +205,7 @@ You've built an example. Here's how to keep going once the workshop's over.
 
 The same workflow will work for other apps and maps. Be specific in your prompts and utilize the skills.
 
-If you didn't need to work through the OAuth workflow this time and used the provided Client ID, follow [pre-work guide 08](../docs/08-create-arcgis-online-oauth-application.md) to learn more.
+If you used the provided Esri Federal Client ID this time, follow [pre-work guide 08](../docs/08-create-arcgis-online-oauth-application.md) to learn more.
 
 Once you've created the app and have an OAuth **Client ID**, you can ask the agent where to put it — usually an `.env.local` file or a config value. OAuth Client IDs are not secrets and are OK to share with the agent; API keys and client secrets are sensitive and should not be shared.
 

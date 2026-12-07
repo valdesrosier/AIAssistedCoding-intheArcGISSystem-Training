@@ -45,9 +45,9 @@ Every exercise has instructions for both VS Code and the GitHub Copilot app.
 - [Guide 07: Set up Experience Builder Developer Edition](docs/07-experience-builder.md) - For the training, complete this setup only if you want to follow the Experience Builder widget development exercise hands-on. You can watch that section without installing Developer Edition.
 
 > [!NOTE]
-> Complete [Guide 08](docs/08-create-arcgis-online-oauth-application.md) if you do not have an Esri Federal ArcGIS Online account or want to use a different ArcGIS Online account.
+> If you have an account in the Esri Federal ArcGIS Online organization, you can skip Guide 08 and use the Client ID provided in Exercise 2. If you don't, complete [Guide 08](docs/08-create-arcgis-online-oauth-application.md) to create your own Client ID. If you don't have an ArcGIS Online account, sign up for a free [ArcGIS Online trial](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial).
 
-- [Guide 08: Create an OAuth application in ArcGIS Online](docs/08-create-arcgis-online-oauth-application.md)
+- [Guide 08: Create an OAuth application in ArcGIS Online](docs/08-create-arcgis-online-oauth-application.md) - Required if you don't have an Esri Federal ArcGIS Online account.
 
 ## Fall 2026 training archive
 
