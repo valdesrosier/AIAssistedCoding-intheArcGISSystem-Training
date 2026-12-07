@@ -7,13 +7,18 @@
 We'll design it first using `/grill-with-docs`, then build it.
 
 > [!IMPORTANT]
-> After copilot has finished responding, you can review what files were created, deleted, or changed by expanding the **Files changed** section in the chat. You can also click on any file to see a diff of what was added or removed. If you don't like the changes, you can click **Undo** to undo them. If you are fine with the changes, you can click the blue **Keep** button.
+> **Review Copilot's changes after each response.**
+>
+> - **In VS Code:** expand the **Files changed** section in the chat. You can click on any file to see a diff of what was added or removed. If you don't like the changes, click **Undo**. If you are fine with the changes, click the blue **Keep** button.
+> - **In the GitHub Copilot app:** open the **Changes** panel and select a file to see its diff. If you don't like a change, ask Copilot to undo it in the prompt box.
 
 ![Command approval from copilot](../docs/assets/copilot-edits-keep-undo-buttons.jpg)
 
 ---
 
-## Step 1 — Open Visual Studio Code
+## Step 1 — Open your training repository
+
+### In VS Code
 
 1. In VS Code: **File → Open Folder** and open the folder location of your cloned respository from the pre-work.
 
@@ -47,11 +52,21 @@ We'll design it first using `/grill-with-docs`, then build it.
    cd ~/dev/SE-Led-Training-AIAssistedCoding
    ```
 
+### In the GitHub Copilot app
+
+1. In the left sidebar, find **Sessions** and confirm that your training repository is listed.
+
+2. If it is not listed, click **+** next to **Sessions**, choose **Open local folder**, and select your cloned repository folder (for example, `C:\dev\SE-Led-Training-AIAssistedCoding`).
+
+You will start a session in your training repository in Step 3.
+
 ---
 
 ## Step 2 — Confirm your AI tools are ready
 
 You installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Val's skills **globally** during pre-work, so there is nothing to install in this project.
+
+### In VS Code
 
 1. Open **Copilot Chat** using the chat box to the right of the search bar at the top of the VS Code window.
 
@@ -59,23 +74,44 @@ You installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Va
 
 3. If the skills are missing, or you want to confirm the Esri MCP server is connected, follow **Step 6: Verify your setup** in [Guide 05: Set up your AI tools in Visual Studio Code](../docs/05-ai-tools-setup-vscode.md#step-6-verify-your-setup).
 
-> [!NOTE]
-> **Using the GitHub Copilot app?** Start a session in your training repository with **Current checkout** and run the prompts from this exercise there. See [Working in the Copilot app during the exercises](../docs/06-ai-tools-setup-copilot-app.md#working-in-the-copilot-app-during-the-exercises).
+### In the GitHub Copilot app
+
+1. In the left sidebar, select **Customize**, then **Installed**. Confirm that **arcgis-sdks-and-apis-plugin** and **mattpocock-skills** are listed and turned on.
+
+2. Select **Skills** and confirm that `python-notebook` from Val's skills is listed.
+
+3. If anything is missing, or you want to confirm the Esri MCP server is connected, follow **Step 7: Start a session and verify your setup** in [Guide 06: Set up your AI tools in the GitHub Copilot app](../docs/06-ai-tools-setup-copilot-app.md#step-7-start-a-session-and-verify-your-setup).
 
 ---
+
 ## Step 3 — Setup your skills and start the design interview
+
+### In VS Code
 
 1. In **Copilot Chat**, select **New Chat** (`+`).
 
-2. Ensure you are on "Agent" mode and select either **GPT-5.6 Sol** or **Claude Opus 5** for the model.
+2. Ensure you are on "Agent" mode and select a frontier Claude or OpenAI model.
 
-3. When it's ready, start by typing a forward slash (`/`) to see the list of available skills. Select `/setup-matt-pocock-skills` from the list by arrowing up or down to highlight it and then press tab. You'll notice that the slash and text turns into a blue pill shape. This is normal for invoking a skill. You are able to type more context after the pill shape, but for now just hit `Enter` to run the skill.
-   - You may be prompted at various times during the skill to allow access to your local files or to run `git` commands. Click **Allow** when prompted.
+### In the GitHub Copilot app
+
+1. In the left sidebar, click **+** next to **Sessions**. Under **Start session in**, select your training repository.
+
+2. Below the prompt box, set these options:
+   - **Environment:** **This computer**
+   - **Workspace:** **Current checkout**
+   - **Mode:** **Interactive**
+   - **Model:** a frontier Claude or OpenAI model
+   - **Tool permissions:** **Ask every time** (click the mode and hover over **Tool permissions**)
+
+### Run the setup skill
+
+1. When it's ready, start by typing a forward slash (`/`) to see the list of available skills. Select `/setup-matt-pocock-skills` from the list by arrowing up or down to highlight it and then press tab. In VS Code, you'll notice that the slash and text turns into a blue pill shape. This is normal for invoking a skill. You are able to type more context after the skill name, but for now just hit `Enter` to run the skill.
+   - You may be prompted at various times during the skill to allow access to your local files or to run `git` commands. Click **Allow** in VS Code, or approve the request in the Copilot app.
 
    > [!NOTE]
    > **What `/setup-matt-pocock-skills` does:** This is a one-time setup command for Matt's skills. It wires them into your project's workflow — it asks which **issue tracker** you use (GitHub, GitLab, or local files), what **labels** you apply when triaging tickets, and where to **save the docs** the skills create (like `GLOSSARY.md` and ADRs). It's what lets later skills publish tickets and save their paper trail in a consistent place. The skills themselves are installed globally, but you run this setup once per project. If you already ran it in this repository for another exercise, you can skip this step.
 
-4. During the setup skill, if asked on the following (you can reply in the chat with natural language):
+2. During the setup skill, if asked on the following (you can reply in the chat with natural language):
    - **Issue tracker:** choose GitHub
    - **Labels:** choose to keep the defaults
    - **Domain Docs :** choose to create AGENTS.md
@@ -91,7 +127,7 @@ You installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Va
 
 1. Start by typing a forward slash (`/`) to see the list of available skills. Select `/grill-with-docs` from the list by arrowing up or down to highlight it and then press tab, but do not press enter yet.
 
-2. Paste the prompt below after the pill shape.
+2. Paste the prompt below after the skill name.
 
 ```
 I want to build an ArcGIS Notebook for an organization administrator in ArcGIS Online that monitors newly created hosted feature services.
@@ -124,7 +160,10 @@ Write all code and files for this project only inside the `exercise-01-python/` 
    - Example: "q1: agreed, q2: explain in less technical terms, q3-6: agreed, q7: yes but add ..."
 
    > [!NOTE]
-   > Copilot may ask your approval to run commands during the course of a response. Be sure to review the **command summary** beneath the code preview to see what commands it wants to run. If you approve, click **Allow**. If you don't, click **Skip** and ask the model to clarify or change its approach.
+   > Copilot may ask your approval to run commands during the course of a response. Be sure to review the **command summary** to see what commands it wants to run.
+   >
+   > - **In VS Code:** the command summary is beneath the code preview. If you approve, click **Allow**. If you don't, click **Skip** and ask the model to clarify or change its approach.
+   > - **In the GitHub Copilot app:** approve the tool request if it matches the task. If it doesn't, deny it and ask the model to clarify or change its approach.
 
    ![Command approval from copilot](../docs/assets/copilot-chat-run-command-approval.jpg)
 
@@ -136,7 +175,7 @@ Write all code and files for this project only inside the `exercise-01-python/` 
 
 ## OPTIONAL - Step 6 - Re-run with a different model
 
-Using the same skill, and same prompt, re-run Step 4. But this time, choose the other model: **Claude Opus 5** or **GPT-5.6 Sol**. Note the differences in the design and implementation.
+Using the same skill, and same prompt, re-run Step 4. But this time, choose a frontier model from the other provider (Claude or OpenAI). Note the differences in the design and implementation.
 
 ### Questions to consider
 

@@ -4,14 +4,17 @@
 
 Use these steps to create OAuth 2.0 credentials for a browser application that signs users in with their ArcGIS accounts.
 
+> [!NOTE]
+> **Who needs this guide?** If you have an account in the [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html), you can skip it and use the Client ID provided in Exercise 2. If you don't, complete this guide to create your own Client ID for Exercise 2.
+
 ## Before you begin
 
 You need:
 
-- An ArcGIS Online account that can create content.
-- The redirect URL used by your application after sign-in. For the JavaScript exercise in this repository, use `https://localhost:*` so the local development server can use any available port.
+- An ArcGIS Online account that can create content. If you don't have one, sign up for a free [ArcGIS Online trial](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial).
+- The redirect URL used by your application after sign-in. For the JavaScript exercise in this repository, use `http://localhost:5173`, the address the exercise app runs on.
 
-The redirect URL must match the URL used by your application. In `https://localhost:*`, the `*` matches whichever local port the development server uses. Production redirect URLs should specify the exact protocol, hostname, port, path, and trailing slash.
+The redirect URL must match the URL used by your application, including the protocol (`http` or `https`) and port. Production redirect URLs should specify the exact protocol, hostname, port, path, and trailing slash.
 
 ## Step 1: Open the developer credentials workflow
 
@@ -33,14 +36,14 @@ This option is intended for applications that require users to sign in with an A
 
 ## Step 3: Configure the redirect URL
 
-1. Enter the redirect URL for your application. For this workshop, use `https://localhost:*`.
+1. Enter the redirect URL for your application. For this workshop, use `http://localhost:5173`.
 2. Under **Application environment**, select **Browser**.
 3. Select **Next**.
 
 ![Redirect URL and Browser application environment settings](assets/arcgis-oauth-03-settings.png)
 
 > [!NOTE]
-> Select **Add** only when you need another redirect URL. If an empty redirect row appears, remove it with the delete button before continuing.
+> The screenshot shows a different redirect URL. Enter `http://localhost:5173` so it matches the address used in Exercise 2. Select **Add** only when you need another redirect URL, such as `https://localhost:*` for HTTPS development servers. If an empty redirect row appears, remove it with the delete button before continuing.
 
 For a deployed application, add its production callback URL as a separate redirect URL. Avoid broad or unrelated URLs.
 

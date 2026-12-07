@@ -7,8 +7,8 @@ In this guide, you will install the **GitHub Copilot app**, connect it to the Ar
 > [!NOTE]
 > New to the toolkit or skills? Read [Guide 04: The ArcGIS agentic developer toolkit and agent skills](04-arcgis-agentic-developer-toolkit.md) first. It explains what each piece does.
 
-> [!IMPORTANT]
-> You still need **VS Code** on this path. In the exercises, you use VS Code to view files, run terminal commands, and preview your work with Live Server. The Copilot app is where you talk to Copilot and review its changes.
+> [!TIP]
+> You do not need VS Code on this path. The Copilot app has panels for reviewing changes, running terminal commands, and previewing pages. If you also set up VS Code, you can keep it open on the same folder to browse files.
 
 ## Quick links
 
@@ -28,8 +28,8 @@ In this guide, you will install the **GitHub Copilot app**, connect it to the Ar
 
 Make sure you have completed:
 
-- [Guide 01](01-github-copilot-vscode-and-git.md): GitHub account, Copilot access, VS Code, and Git
-- [Guide 02](02-visual-studio-code.md): VS Code extensions, Copilot sign-in, and your cloned training repository
+- [Guide 01](01-github-copilot-vscode-and-git.md): GitHub account, Copilot access, and Git
+- [Guide 02](02-coding-interface-and-repository.md): Copilot app sign-in and your cloned training repository
 - [Guide 03](03-development-tools.md): Node.js. The skills installer needs **Node.js 22.20.0 or later**, and the workshop version (24.19.0) meets that requirement.
 
 > [!IMPORTANT]
@@ -39,27 +39,17 @@ Make sure you have completed:
 
 ## Step 1: Install and sign in to the GitHub Copilot app
 
-1. Go to the [GitHub Copilot app download page](https://github.com/features/ai/github-app).
-2. Download the installer for your operating system and run it.
-3. Open the GitHub Copilot app.
-4. Click **Sign in to GitHub** and complete the sign-in in your browser. Use the same GitHub account that has Copilot access.
-5. If the app asks you to select repositories, you can skip this for now. You will add the training repository in Step 2.
-6. Choose a theme.
+If you completed [Guide 02, Step 3](02-coding-interface-and-repository.md#step-3-set-up-the-github-copilot-app), the app is already installed and signed in. Open it and continue to Step 2.
 
-For more detail, see GitHub's [quickstart for the GitHub Copilot app](https://docs.github.com/copilot/get-started/quickstart-copilot-app).
-
-<!--
-SCREENSHOT TODO: Copilot app first run
-File: docs/assets/copilot-app-sign-in.png
-Capture: Show the GitHub Copilot app welcome screen with the Sign in to GitHub button.
-Alt text: The GitHub Copilot app welcome screen with the Sign in to GitHub button.
--->
+If not, follow [Guide 02, Step 3](02-coding-interface-and-repository.md#step-3-set-up-the-github-copilot-app) now.
 
 [Back to Quick links](#quick-links)
 
 ## Step 2: Add the training repository
 
-Add the clone you created in Guide 02 so that Copilot's changes land in the same folder you open in VS Code.
+If you completed [Guide 02, Step 5](02-coding-interface-and-repository.md#in-the-github-copilot-app), your training repository is already in the app. Continue to Step 3.
+
+If not, add the clone you created in Guide 02 so that Copilot works in that folder.
 
 1. In the left sidebar, click **+** next to **Sessions**.
 2. Choose **Open local folder**.
@@ -121,7 +111,7 @@ Use this option only if you cannot install plugins. It follows Esri's [Install a
 
 #### Install the Esri skills
 
-1. Open a terminal: **Windows Terminal** or **PowerShell** on Windows, or **Terminal** on macOS. You can also use the terminal in VS Code.
+1. Open a terminal: **Windows Terminal** or **PowerShell** on Windows, or **Terminal** on macOS. You can also use the terminal panel in the Copilot app or the terminal in VS Code.
 2. Run this command:
 
    ```shell
@@ -162,7 +152,7 @@ Matt Pocock's skills also install as a plugin from a marketplace.
 
 Val's skills are not a plugin, so you install them from a terminal with the `npx skills` command. Adding `-g` installs them globally, and `-a github-copilot` puts them in `~/.copilot/skills`, where the Copilot app, Copilot CLI, and VS Code all find them.
 
-1. Open a terminal: **Windows Terminal** or **PowerShell** on Windows, or **Terminal** on macOS. You can also use the terminal in VS Code.
+1. Open a terminal: **Windows Terminal** or **PowerShell** on Windows, or **Terminal** on macOS. You can also use the terminal panel in the Copilot app or the terminal in VS Code.
 2. Run this command:
 
    ```shell
@@ -192,16 +182,25 @@ Val's skills are not a plugin, so you install them from a terminal with the `npx
 
 Complete this step once so that the Copilot app keeps the Esri and Matt Pocock plugins up to date automatically.
 
-1. Open your personal Copilot settings file in VS Code. In a terminal, run:
+1. Open your personal Copilot settings file in a text editor. In a terminal, run one of these commands:
 
    ```powershell
-   code $HOME\.copilot\settings.json
+   # Windows, in Notepad:
+   notepad $HOME\.copilot\settings.json
 
-   # On macOS, use:
-   # code ~/.copilot/settings.json
+   # Windows, in VS Code:
+   code $HOME\.copilot\settings.json
    ```
 
-   If the file does not exist yet, VS Code opens a new, empty file with that name.
+   ```shell
+   # macOS, in TextEdit (creates the file first if it does not exist):
+   touch ~/.copilot/settings.json && open -e ~/.copilot/settings.json
+
+   # macOS, in VS Code:
+   code ~/.copilot/settings.json
+   ```
+
+   If the file does not exist yet, Notepad asks whether to create it. Select **Yes**. VS Code opens a new, empty file with that name.
 
 2. If the file is empty, paste the following and save it. If the file already has settings, for example `extraKnownMarketplaces` entries added by the app in Steps 3 and 4, merge these values into the existing section instead of adding a second one. The important part is `"autoUpdate": true` for each marketplace.
 
@@ -236,9 +235,9 @@ Complete this step once so that the Copilot app keeps the Esri and Matt Pocock p
    | Setting          | Choose                                                                                       |
    | ---------------- | -------------------------------------------------------------------------------------------- |
    | Environment      | **This computer**                                                                            |
-   | Workspace        | **Current checkout**. This keeps Copilot's changes in the folder you open in VS Code.       |
+   | Workspace        | **Current checkout**. This keeps Copilot's changes in your training repository folder.       |
    | Mode             | **Interactive**                                                                              |
-   | Model            | **GPT-5.6 Sol** or **Claude Opus 5**                                                         |
+   | Model            | A frontier Claude or OpenAI model                                                            |
    | Tool permissions | **Ask every time**. You approve each action, which is the best way to learn what Copilot does. |
 
 4. Copy this prompt from Esri's setup guide into the prompt box and send it. Approve any requests to use tools.
@@ -276,9 +275,9 @@ Alt text: A GitHub Copilot app session confirming the Esri MCP server is connect
 
 ## Working in the Copilot app during the exercises
 
-The exercises are written for Copilot Chat in VS Code. When an exercise says to do something in Copilot Chat, use this table to do the same thing in the Copilot app.
+Each exercise step that differs between interfaces has an **In the GitHub Copilot app** section. Use this table as a quick reference for how VS Code actions map to the Copilot app.
 
-| In the exercise, when it says to...          | In the GitHub Copilot app, do this                                                                                     |
+| In VS Code, you...                           | In the GitHub Copilot app, do this                                                                                     |
 | -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
 | Open a **New Chat**                          | Click **+** next to **Sessions** and start a session in your training repository with **Current checkout**.            |
 | Use **Agent** mode                           | Use **Interactive** mode. Use **Plan** mode when you want Copilot to plan before it changes files.                     |
@@ -286,7 +285,8 @@ The exercises are written for Copilot Chat in VS Code. When an exercise says to 
 | Run a skill such as `/grill-with-docs`       | Type `/` in the prompt box and choose the skill.                                                                       |
 | Attach a file                                | Type `@` in the prompt box and choose the file.                                                                        |
 | Review Copilot's changes                     | Open **Changes** to review the diff.                                                                                   |
-| Run a terminal command or preview a page     | Use VS Code. Open the same training repository folder there.                                                           |
+| Run a terminal command                       | Open the terminal panel in the session, or ask Copilot to run the command.                                             |
+| Preview a page with Live Preview             | Ask Copilot to start a local web server, then open the URL in the browser panel or in your web browser.                |
 
 [Back to Quick links](#quick-links)
 
@@ -312,7 +312,7 @@ The exercises are written for Copilot Chat in VS Code. When an exercise says to 
 | The server is connected but Copilot does not use its tools. | Ask Copilot to test `search_esri_developer_docs` with a simple query, such as `ArcGIS API key authentication`. If you chose **Ask every time**, approve the tool call. |
 | Skills are missing.                                         | Start a new session after installing. If they are still missing, restart the app.                                                                                     |
 | Every skill appears twice.                                  | You have both a plugin and an `npx skills` install of the same collection, or a project copy left from an earlier workshop. Keep one and remove the other.            |
-| Copilot's changes do not appear in VS Code.                 | Make sure the session uses **Current checkout**, not **New worktree**, and that VS Code has the same folder open.                                                     |
+| Copilot's changes do not appear in your training folder.    | Make sure the session uses **Current checkout**, not **New worktree**. If you also use VS Code, make sure it has the same folder open.                                |
 | `npx` returns an error on Windows.                          | Use `npx.cmd` instead of `npx`.                                                                                                                                       |
 
 Still stuck? Ask Copilot for help with this prompt from Esri, and include any error message you see:
@@ -323,4 +323,4 @@ Help troubleshoot my ArcGIS agentic developer toolkit setup. Check the MCP confi
 
 [Back to Quick links](#quick-links)
 
-Next: [Set up Experience Builder Developer Edition (optional)](07-experience-builder.md)
+Next: [Exercise 0B — GitHub Copilot app](../exercise-00-development-environment/exercise-00b-copilot-app-setup.md)

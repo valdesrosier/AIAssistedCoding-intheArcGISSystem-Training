@@ -1,15 +1,15 @@
-# Exercise 0 — VS Code and GitHub Copilot setup
+# Exercise 0A — VS Code and GitHub Copilot Chat
 
 [Back to the pre-work overview](../README.md)
 
 > 💡 **Tip:** Press `Ctrl+Shift+V` to view this file as a formatted preview (or `Cmd+Shift+V` on macOS).
 
-**What you'll practice:** finding your way around VS Code, using Copilot Chat, reviewing proposed actions and file changes, and working in the integrated terminal.
+**What you'll practice:** finding your way around VS Code, using Copilot Chat, reviewing proposed actions and file changes, checking your skills and the Esri MCP server, and working in the integrated terminal.
 
 Complete this quick walkthrough before the first project-building exercise, then return to it whenever you need help finding a tool or reviewing Copilot's work.
 
 > [!NOTE]
-> **Using the GitHub Copilot app?** Still complete this walkthrough. You use VS Code to open files, run terminal commands, and preview your work on both paths. For how Copilot Chat steps map to the app, see [Working in the Copilot app during the exercises](../docs/06-ai-tools-setup-copilot-app.md#working-in-the-copilot-app-during-the-exercises).
+> **Using the GitHub Copilot app?** Complete [Exercise 0B — GitHub Copilot app](exercise-00b-copilot-app-setup.md) instead. If you also plan to keep VS Code open to browse files, sections 1, 2, and 6 of this walkthrough are useful too.
 
 ## Quick links
 
@@ -18,7 +18,8 @@ Complete this quick walkthrough before the first project-building exercise, then
 - [2. Open and navigate files](#2-open-and-navigate-files)
 - [3. Open Copilot Chat](#3-open-copilot-chat)
 - [4. Have Copilot write a project-level instruction for you](#4-have-copilot-write-a-project-level-instruction-for-you)
-- [5. Use the integrated terminal](#5-use-the-integrated-terminal)
+- [5. Check your skills and the Esri MCP server](#5-check-your-skills-and-the-esri-mcp-server)
+- [6. Use the integrated terminal](#6-use-the-integrated-terminal)
 
 ## Quick recovery reference
 
@@ -28,6 +29,7 @@ Complete this quick walkthrough before the first project-building exercise, then
 | Find text everywhere      | Select **Search** in the Activity Bar.                                        |
 | Open Chat                 | Select the **Chat** icon or **View > Chat**.                                  |
 | Start over with Copilot   | Select **New Chat** (`+`).                                                    |
+| Run a skill               | Type `/` in Chat and choose the skill.                                        |
 | Open the terminal         | Select **Terminal > New Terminal**.                                           |
 | Approve a proposed action | Review the command and summary, then select **Allow** or **Skip**.            |
 | Review Copilot edits      | Expand **Files changed**, inspect the diff, then select **Keep** or **Undo**. |
@@ -127,7 +129,7 @@ At the start of each exercise:
 2. Select **Agent** mode when you want Copilot to inspect files, edit the project, or run commands.
    ![Copilot agent mode](../docs/assets/copilot-agent-mode.png)
 
-3. Next to Agent, click the model picker and select either **GPT-5.6 Sol** or **Claude Opus 5** as the model.
+3. Next to Agent, click the model picker and select a frontier Claude or OpenAI model.
    ![The model picker in the Copilot Chat panel](../docs/assets/copilot-models.png)
 
 When Agent mode requests permission or proposes edits, follow the **Review actions before approving them** and **Review file changes** notes above.
@@ -190,7 +192,44 @@ Copilot should then create the project-wide instruction file with the specified 
 
 [Back to Quick links](#quick-links)
 
-## 5. Use the integrated terminal
+## 5. Check your skills and the Esri MCP server
+
+During pre-work, you installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Val's skills. Here's how to find and use them in Chat.
+
+- **Skills** are step-by-step instructions Copilot can follow. Type `/` in the Chat input box to see them. Copilot can also pick a skill on its own when your prompt matches what the skill is for.
+- **The Esri MCP server for developer documentation** gives Copilot tools to search and read official ArcGIS documentation. Copilot uses it when you ask about ArcGIS, and you can ask for it by name.
+
+### Try it
+
+1. Select **New Chat** (`+`) and make sure you are in **Agent** mode.
+2. Type `/` in the Chat input box and scroll through the list. Find `/grill-with-docs`, `/setup-matt-pocock-skills`, and `/arcgis-html-css`. Press `Esc` to close the list.
+3. Copy this prompt into Chat and send it:
+
+   ```text
+   Use the Esri MCP server for developer documentation to explain, in plain
+   language, the difference between an API key and OAuth 2.0 user
+   authentication in ArcGIS. Include links to the pages you used.
+
+   Do not edit files or run terminal commands.
+   ```
+
+4. If Copilot asks for permission to use an MCP tool such as `search_esri_developer_docs`, review the request and select **Allow**.
+
+Copilot should answer with links to pages on `developers.arcgis.com`. That tells you the Esri MCP server is working.
+
+> [!TIP]
+> If the skills or the MCP tools are missing, follow **Step 6: Verify your setup** in [Guide 05: Set up your AI tools in Visual Studio Code](../docs/05-ai-tools-setup-vscode.md#step-6-verify-your-setup).
+
+<!--
+SCREENSHOT TODO: Skills list in Copilot Chat
+File: docs/assets/copilot-chat-skills-list.png
+Capture: Show the Copilot Chat input box with / typed and the list of skills open, including grill-with-docs and setup-matt-pocock-skills.
+Alt text: The Copilot Chat skills list opened by typing a forward slash.
+-->
+
+[Back to Quick links](#quick-links)
+
+## 6. Use the integrated terminal
 
 Open the terminal with **Terminal > New Terminal** or `` Ctrl+` `` on Windows and macOS. It opens in the bottom panel and lets you run project commands without leaving VS Code.
 

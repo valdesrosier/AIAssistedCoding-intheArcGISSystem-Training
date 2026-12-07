@@ -22,7 +22,7 @@ A quick note on versioning ([Experience Builder release and version table](https
 
 The developer edition of Experience Builder requires a Client ID to connect to ArcGIS Online or ArcGIS Enterprise. This is a unique identifier that allows the developer edition of Experience Builder to authenticate with your ArcGIS account and access the necessary resources.
 
-1. Log into the ArcGIS Online or ArcGIS Enterprise organization that you'd like to use for this workshop. We will not go through deploying the widget on ArcGIS Enterprise, so these credentials will just serve to give you access to your existing Experience Builder apps, and either an ArcGIS Online or Enterprise organization will work.
+1. Log into the ArcGIS Online or ArcGIS Enterprise organization that you'd like to use for this workshop. We will not go through deploying the widget on ArcGIS Enterprise, so these credentials will just serve to give you access to your existing Experience Builder apps, and either an ArcGIS Online or Enterprise organization will work. If you have an Esri Federal account, you can use it. If you don't have an ArcGIS account, sign up for a free [ArcGIS Online trial](https://www.esri.com/en-us/arcgis/products/arcgis-online/trial).
 
 2. In the New Item dialog box, select Application.
 
@@ -86,19 +86,35 @@ npm start
 
 The Client service is responsible for running the webpack server, which is used to bundle and load your custom widgets and themes. The client service must be running in order to see your changes in the builder interface.
 
+Open a second terminal in your unzipped Experience Builder folder. Use the steps for your coding interface.
+
+### In VS Code
+
 1. Open VS Code in a New Window.
 
 2. In VS Code: File → Open Folder and open the folder location of your unzipped Experience Builder files.
 
 3. Open a terminal inside VS Code: **Terminal → New Terminal** (or `` Ctrl+` ``).
 
-4. Within the terminal, browse to the `/client` directory of the Experience Builder files that you unzipped in the previous section using the `cd` command.
+### In the GitHub Copilot app or a standalone terminal
+
+1. Open a new PowerShell window (or Terminal on macOS). You can also add your unzipped Experience Builder folder to the GitHub Copilot app with **+** next to **Sessions** > **Open local folder**, then open the terminal panel in a session.
+
+2. Use the `cd` command to go to the folder location of your unzipped Experience Builder files. For example:
+
+   ```powershell
+   cd C:\dev\arcgis-experience-builder-1.20
+   ```
+
+### Start the Client Service
+
+1. Within the terminal, browse to the `/client` directory of the Experience Builder files that you unzipped in the previous section using the `cd` command.
 
 ```powershell
 cd client
 ```
 
-5. Run the following commands (If you had the privileges error from installing the server service, run `npm.cmd ci` and `npm.cmd start` as well):
+2. Run the following commands (If you had the privileges error from installing the server service, run `npm.cmd ci` and `npm.cmd start` as well):
 
 ```powershell
 npm ci
@@ -114,4 +130,4 @@ npm start
 > [!NOTE]
 > If you are using Chrome, you may experience issues. Try using Edge or Firefox instead.
 
-5. Feel free to explore the Dev Edition on your machine, when you are done, type `ctrl+c` and `Y` to end the process for both the `/server` and `/client`. We will spin this back up during the final exercise in the training.
+3. Feel free to explore the Dev Edition on your machine, when you are done, type `ctrl+c` and `Y` to end the process for both the `/server` and `/client`. We will spin this back up during the final exercise in the training.

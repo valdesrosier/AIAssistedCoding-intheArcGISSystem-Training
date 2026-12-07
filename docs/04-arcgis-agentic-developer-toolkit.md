@@ -150,12 +150,12 @@ You usually do not need to name a skill. Copilot reads each skill's description 
 
 ## Choose your setup path
 
-You can run Copilot in two places. Pick the one you want to use during the workshop. You can set up both if you like.
+You can run Copilot in two places. Pick the one you chose in [Guide 02](02-coding-interface-and-repository.md#step-1-choose-your-coding-interface). You can set up both if you like. Every exercise has instructions for both paths.
 
 | Path                                                                                  | Choose it if...                                                                                                   |
 | ------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| [Guide 05: Set up your AI tools in Visual Studio Code](05-ai-tools-setup-vscode.md)   | You want Copilot Chat inside the editor where you view and preview your files. The exercises are written for this path. |
-| [Guide 06: Set up your AI tools in the GitHub Copilot app](06-ai-tools-setup-copilot-app.md) | You want a dedicated desktop app for agent sessions. You will still use VS Code to open and preview files.       |
+| [Guide 05: Set up your AI tools in Visual Studio Code](05-ai-tools-setup-vscode.md)   | You want Copilot Chat inside the editor where you view and preview your files.                                   |
+| [Guide 06: Set up your AI tools in the GitHub Copilot app](06-ai-tools-setup-copilot-app.md) | You want a dedicated desktop app for agent sessions, with panels for changes, terminal commands, and previews. |
 
 > [!NOTE]
 > Plugins, skills, and MCP servers you install globally are shared between Copilot CLI, the GitHub Copilot app, and VS Code on the same computer. If you set up both paths, you do not need to install everything twice. Each guide tells you how to check.

@@ -2,14 +2,14 @@
 
 | Term                      | Definition                                                                                                                           |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| **VS Code**               | The free editor where we'll write code and talk to Copilot. Our home base.                                                           |
+| **VS Code**               | A free editor where you can write code and talk to Copilot through Copilot Chat. One of the two coding interfaces for the workshop.  |
 | **Git**                   | The version-control tool that tracks changes and talks to GitHub. Runs on your machine.                                              |
 | **GitHub**                | Cloud home for code. Stores projects and codebases and is where you've created an account and accessed the pre-work.                 |
-| **GitHub Copilot**        | The AI assistant inside VS Code. "Chat" answers questions; "Agent mode" acts on your files.                                          |
-| **GitHub Copilot app**    | A desktop app for running Copilot agent sessions outside VS Code. An optional alternative to Copilot Chat for the exercises.         |
+| **GitHub Copilot**        | GitHub's AI assistant. You can use it in VS Code (Copilot Chat) or in the GitHub Copilot app. It can answer questions or act on your files. |
+| **GitHub Copilot app**    | A desktop app for running Copilot agent sessions. The other coding interface for the workshop, alongside VS Code.                    |
 | **MCP server**            | A service that gives Copilot extra tools using the Model Context Protocol (MCP), such as searching a documentation site.            |
 | **Esri MCP server for developer documentation** | Esri's MCP server. It lets Copilot search and read official ArcGIS developer documentation instead of guessing.  |
-| **Agent skill**           | A folder of instructions (a `SKILL.md` file) that teaches Copilot how to do a specific task. Run one by typing `/` in Chat.          |
+| **Agent skill**           | A folder of instructions (a `SKILL.md` file) that teaches Copilot how to do a specific task. Run one by typing `/` in the prompt box. |
 | **Esri developer agent skills** | Esri's official skills for building with ArcGIS SDKs and APIs, such as `build-with-arcgis-maps-sdk-for-javascript`.            |
 | **ArcGIS agentic developer toolkit** | Esri's name for the Esri MCP server for developer documentation and the Esri developer agent skills used together.     |
 | **Plugin / marketplace**  | A plugin bundles skills and MCP servers into one install that can update itself. A marketplace is a GitHub repository that lists plugins. |

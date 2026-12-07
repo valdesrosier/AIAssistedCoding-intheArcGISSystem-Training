@@ -24,7 +24,7 @@ In this guide, you will connect Copilot in VS Code to the ArcGIS agentic develop
 Make sure you have completed:
 
 - [Guide 01](01-github-copilot-vscode-and-git.md): GitHub account, Copilot access, VS Code, and Git
-- [Guide 02](02-visual-studio-code.md): VS Code extensions, Copilot sign-in, and your cloned training repository
+- [Guide 02](02-coding-interface-and-repository.md): VS Code extensions, Copilot sign-in, and your cloned training repository
 - [Guide 03](03-development-tools.md): Node.js. The skills installer needs **Node.js 22.20.0 or later**, and the workshop version (24.19.0) meets that requirement.
 
 > [!IMPORTANT]
@@ -214,7 +214,7 @@ VS Code checks the plugins you installed from source for updates automatically w
 
 1. Close and reopen VS Code so it loads the new plugins and skills.
 2. Open **Copilot Chat** and select **New Chat** (`+`).
-3. Make sure you are in **Agent** mode and select either **GPT-5.6 Sol** or **Claude Opus 5** as the model.
+3. Make sure you are in **Agent** mode and select a frontier Claude or OpenAI model.
 4. Copy this prompt from Esri's setup guide into Chat and send it. Approve any requests to use tools.
 
    ```text
@@ -280,4 +280,4 @@ Help troubleshoot my ArcGIS agentic developer toolkit setup. Check the MCP confi
 
 [Back to Quick links](#quick-links)
 
-Next: [Set up Experience Builder Developer Edition (optional)](07-experience-builder.md)
+Next: [Exercise 0A — VS Code and GitHub Copilot Chat](../exercise-00-development-environment/exercise-00a-vscode-setup.md)
