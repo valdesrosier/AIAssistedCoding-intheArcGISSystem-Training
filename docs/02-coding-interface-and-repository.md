@@ -49,7 +49,7 @@ Open the **Extensions** panel, search for each extension by name, and install it
 
 ### Sign in to GitHub Copilot in VS Code
 
-After your [IST request from Step 2](01-github-copilot-vscode-and-git.md#step-2-request-github-copilot-access) is approved, connect Copilot inside VS Code.
+After you have [Copilot access from Guide 01, Step 2](01-github-copilot-vscode-and-git.md#step-2-get-github-copilot-access), connect Copilot inside VS Code.
 
 > [!NOTE]
 > You may need to sign out of your GitHub account within VSCode and back in if you do not see the option to open the chat or it doesn't automatically open.
@@ -112,7 +112,7 @@ After your [IST request from Step 2](01-github-copilot-vscode-and-git.md#step-2-
 
 Skip this step if you are using only VS Code.
 
-After your [IST request from Step 2](01-github-copilot-vscode-and-git.md#step-2-request-github-copilot-access) is approved, install the app and sign in.
+After you have [Copilot access from Guide 01, Step 2](01-github-copilot-vscode-and-git.md#step-2-get-github-copilot-access), install the app and sign in.
 
 1. Go to the [GitHub Copilot app download page](https://github.com/features/ai/github-app).
 2. Download the installer for your operating system and run it.

@@ -7,7 +7,7 @@ Complete the required steps in this guide **before** the workshop. It takes abou
 This workshop uses the [ArcGIS agentic developer toolkit](https://developers.arcgis.com/ai/arcgis-agentic-developer-toolkit/) from Esri. It connects GitHub Copilot to official ArcGIS documentation through the **Esri MCP server for developer documentation** and gives Copilot ArcGIS-specific instructions through **Esri developer agent skills**.
 
 > [!IMPORTANT]
-> Request GitHub Copilot access first. Approval usually clears the same day, but can take **2-3 business days**. Submit the request before installing anything, then complete the remaining setup while it processes.
+> Get GitHub Copilot access first. **Esri staff** request it through IST; approval usually clears the same day, but can take **2-3 business days**. **Everyone else** needs a Copilot plan on their GitHub account, from their organization or their own subscription. See [Guide 01, Step 2](docs/01-github-copilot-vscode-and-git.md#step-2-get-github-copilot-access). Start this before installing anything, then complete the remaining setup while it processes.
 
 > [!TIP]
 > Refer to the [Vocab Level Set](VOCAB-GUIDE.md) whenever you encounter an unfamiliar term during pre-work or the workshop.

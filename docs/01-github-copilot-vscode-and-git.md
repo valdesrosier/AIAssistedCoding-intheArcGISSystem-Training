@@ -7,7 +7,9 @@
 > [!IMPORTANT]
 > Do this first. Everything else connects through your GitHub account.
 
-Your GitHub account is how you will sign in to Esri's enterprise GitHub Copilot. You only need a free **personal** account.
+Your GitHub account is how you will sign in to GitHub Copilot. You only need a free **personal** account. If you already have one, you can use it.
+
+### Esri staff
 
 1. Go to [GitHub sign-up](https://github.com/signup) and create a free account with your **Esri email address**.
 2. Verify your email when GitHub sends the confirmation.
@@ -16,11 +18,20 @@ Your GitHub account is how you will sign in to Esri's enterprise GitHub Copilot.
 > [!NOTE]
 > Use a personal GitHub account, not a separate Esri-issued account, and associate it with Esri as your workplace. Esri's SSO grants your enterprise Copilot seat through that account. You can use the same account for personal projects and work access.
 
+### Everyone else
+
+1. Go to [GitHub sign-up](https://github.com/signup) and create a free account, or sign in to the account you already have.
+2. Verify your email when GitHub sends the confirmation.
+
+If your organization provides GitHub Copilot, use the GitHub account it has assigned a Copilot seat to.
+
 ### Quick check
 
-You can log in at [github.com](https://github.com) and see your profile. You are ready for the Copilot request in Step 2.
+You can log in at [github.com](https://github.com) and see your profile. You are ready to get Copilot access in Step 2.
 
-## Step 2: Request GitHub Copilot access
+## Step 2: Get GitHub Copilot access
+
+### Esri staff
 
 > [!IMPORTANT]
 > Submit this request before installing anything. It is often approved the same day, but allow up to **2-3 business days**.
@@ -29,7 +40,19 @@ You can log in at [github.com](https://github.com) and see your profile. You are
 2. Submit the request with your Esri credentials.
 3. Watch for a confirmation that access has been granted.
 
-You do not need to wait for approval before continuing. You will need approved access when you [sign in to Copilot in VS Code or the GitHub Copilot app](02-coding-interface-and-repository.md#step-1-choose-your-coding-interface).
+### Everyone else
+
+You need a GitHub Copilot plan on your GitHub account. Use one of these options:
+
+- **Your organization's plan:** If your organization has **Copilot Business** or **Copilot Enterprise**, ask your GitHub administrator to assign you a seat. Approval time depends on your organization.
+- **Your own plan:** Subscribe to **Copilot Pro** or **Copilot Pro+** from [Plans for GitHub Copilot](https://docs.github.com/en/copilot/get-started/plans).
+
+> [!NOTE]
+> **Copilot Free** works with VS Code and the GitHub Copilot app, but it has a limited monthly allowance and uses automatic model selection only. You may run out of allowance during the workshop, and you can't choose the frontier models the exercises recommend.
+
+### Before you continue
+
+You do not need to wait for approval before continuing. You will need Copilot access when you [sign in to Copilot in VS Code or the GitHub Copilot app](02-coding-interface-and-repository.md#step-1-choose-your-coding-interface).
 
 ## Step 3: Install Visual Studio Code
 
