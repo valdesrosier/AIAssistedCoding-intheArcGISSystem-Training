@@ -64,4 +64,4 @@ Mac users can use `nvm` (Node Version Manager) to install Node.js. If you alread
   npm -v # Should print "11.17.0".
 ```
 
-Next: [Set up Experience Builder Developer Edition (optional)](04-experience-builder.md)
+Next: [Learn about the ArcGIS agentic developer toolkit and agent skills](04-arcgis-agentic-developer-toolkit.md)

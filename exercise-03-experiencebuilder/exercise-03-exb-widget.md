@@ -9,7 +9,7 @@ This exercise is optional to complete. Valerie will demonstrate the workflow. Fe
 
 We'll design it first using `/grill-with-docs`, then build it.
 
-> **Before you start:** This exercise requires Experience Builder Developer Edition, installed in pre-work doc 4: [Set up Experience Builder Developer Edition (optional)](../docs/04-experience-builder.md). We're going to use **Experience Builder Developer Edition 1.20** which will allow you to deploy custom widgets on **ArcGIS Enterprise 12.1**. When developing custom widgets in the future, confirm the version you need with the [Experience Builder release and version table](https://developers.arcgis.com/experience-builder/guide/release-versions/).
+> **Before you start:** This exercise requires Experience Builder Developer Edition, installed in pre-work guide 07: [Set up Experience Builder Developer Edition (optional)](../docs/07-experience-builder.md). We're going to use **Experience Builder Developer Edition 1.20** which will allow you to deploy custom widgets on **ArcGIS Enterprise 12.1**. When developing custom widgets in the future, confirm the version you need with the [Experience Builder release and version table](https://developers.arcgis.com/experience-builder/guide/release-versions/).
 
 ---
 
@@ -30,71 +30,31 @@ You'll work inside the Experience Builder Developer Edition folder you downloade
 
 ---
 
-## Step 2 — Install the Skills
+## Step 2 — Confirm your skills are available in this folder
 
-Because we're in a new project, you will need to add the skills again. This is the same workflow as Exercise 1.
+Even though this is a new folder, you don't need to install anything. The skills you installed during pre-work are **global**, so they follow you into every folder you open.
 
-Run these two commands, one at a time, in the terminal:
+1. Open **Copilot Chat** using the chat box to the right of the search bar at the top of the VS Code window.
 
-### Command 1
+2. Type a forward slash (`/`) in the chat input box. You should see `/setup-matt-pocock-skills`, `/grill-with-docs`, and `/exb-widget` in the list. Press `Esc` to close the list.
 
-```
-npx skills@latest add mattpocock/skills
-```
+3. If the skills are missing, follow **Step 6: Verify your setup** in [Guide 05: Set up your AI tools in Visual Studio Code](../docs/05-ai-tools-setup-vscode.md#step-6-verify-your-setup).
 
-> **Windows note:** If the command above returns an error, try:
->
-> `npx.cmd skills@latest add mattpocock/skills`
+> [!NOTE]
+> **Using the GitHub Copilot app?** Add your Experience Builder folder with **+** next to **Sessions** > **Open local folder**, then start a session in it with **Current checkout**. Keep using VS Code for the terminals that run Experience Builder.
 
-1. Your keyboard strokes will be to paste the above then hit enter to run.
-
-2. If prompted with `Ok to proceed? (y)`, type `y` and hit `Enter`.
-
-3. When the skills load, press the spacebar on your keyboard to select all skills. All the empty dots in the terminal will turn green indicating they have been selected. Press `Enter` to continue.
-
-4. No need to install additional agents, so press `Enter` again.
-
-5. The setup defaults to `Project` - which installs in the current directory, press `Enter` to confirm.
-
-6. Press `Enter` to proceed with installation.
-
-7. If successful, you should see a message like this:
-
-   `Done! Review skills before use; they run with full agent permissions.`
-
-### Command 2
-
-```
-npx skills@latest add valdesrosier/arcgis-skills
-```
-
-> **Windows note:** If the command above returns an error, try:
->
-> `npx.cmd skills@latest add valdesrosier/arcgis-skills`
-
-1. As with `Command 1`, press the spacebar on your keyboard to select all ArcGIS Skills. All the empty dots in the terminal will turn green indicating they have been selected. Press `Enter` to continue.
-
-2. No need to install additional agents, so press `Enter` again.
-
-3. As before, the setup defaults to `Project` - which installs in the current directory, press `Enter` to confirm.
-
-4. Press `Enter` to proceed with installation.
-
-5. If successful, you should see a message like this:
-
-   `Done! Review skills before use; they run with full agent permissions.`
-
+---
 ## Step 3 — Setup your skills and start the design interview
 
-1. Open **Copilot Chat** using the chat box to the right of the search bar at the top of the Visual Studio window.
+1. In **Copilot Chat**, select **New Chat** (`+`).
 
-2. Ensure you are on "Agent" mode and select either **GPT 5.6 Sol** or **Opus 5** for the model.
+2. Ensure you are on "Agent" mode and select either **GPT-5.6 Sol** or **Claude Opus 5** for the model.
 
 3. When it's ready, start by typing a forward slash (`/`) to see the list of available skills. Select `/setup-matt-pocock-skills` from the list by arrowing up or down to highlight it and then press tab. You'll notice that the slash and text turns into a blue pill shape. This is normal for invoking a skill. You are able to type more context after the pill shape, but for now just hit `Enter` to run the skill.
    - You may be prompted at various times during the skill to allow access to your local files or to run `git` commands. Click **Allow** when prompted.
 
    > [!NOTE]
-   > **What `/setup-matt-pocock-skills` does:** This is a one-time setup command for Matt's skills. It wires them into your project's workflow — it asks which **issue tracker** you use (GitHub, Linear, or local files), what **labels** you apply when triaging tickets, and where to **save the docs** the skills create (like `CONTEXT.md` and ADRs). It's what lets later skills publish tickets and save their paper trail in a consistent place. You run it once per project — we're running it here in the cloned repo, and exercises 2 and 3 reuse it.
+   > **What `/setup-matt-pocock-skills` does:** This is a one-time setup command for Matt's skills. It wires them into your project's workflow — it asks which **issue tracker** you use (GitHub, GitLab, or local files), what **labels** you apply when triaging tickets, and where to **save the docs** the skills create (like `GLOSSARY.md` and ADRs). It's what lets later skills publish tickets and save their paper trail in a consistent place. You run it once per project. The Experience Builder folder is a new project, so we run it again here and use local markdown files as the issue tracker.
 
 4. During the setup skill, if asked on the following (you can reply in the chat with natural language):
    - **Issue tracker:** choose local markdown
@@ -117,7 +77,7 @@ npx skills@latest add valdesrosier/arcgis-skills
 ```
 I'd like to build an ArcGIS Experience Builder custom widget that is a radar chart (spider chart). I am using Experience Builder developer edition version 1.20 and will deploy it on ArcGIS Enterprise 12.1.
 
-Before grilling me on design decisions, use the the exb-widget skill and the arcgis-docs-lookup skill to look up anything you are not sure about for the overall design and approach.
+Before grilling me on design decisions, use the exb-widget skill for Experience Builder widget patterns. Use the Esri MCP server for developer documentation, and the arcgis-docs-lookup skill if needed, to look up anything you are not sure about for the overall design and approach, and to confirm the APIs you plan to use exist in Experience Builder 1.20.
 
 The widget draws a radar chart from a single configured feature layer - select the layer from the map in the widget settings: each feature is one record, and I pick which numeric fields become the axes through the settings panel, so don't hard-code field names.
 
@@ -157,7 +117,7 @@ Ask me about anything ambiguous before we settle the design.
 
    ![Command approval from copilot](../docs/assets/copilot-chat-run-command-approval.jpg)
 
-2. When the design is settled, copilot may begin implementing on its own. If not you can use the `/implement` skill to tell it to start building the cards and any other files needed for the project.
+2. When the design is settled, copilot may begin implementing on its own. If not you can use the `/implement` skill to tell it to start building the widget and any other files needed for the project.
 
    The widget gets built under `client/your-extensions/widgets/` inside your Experience Builder folder.
 

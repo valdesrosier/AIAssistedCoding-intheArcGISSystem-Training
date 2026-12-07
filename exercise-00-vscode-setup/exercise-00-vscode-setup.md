@@ -8,6 +8,9 @@
 
 Complete this quick walkthrough before the first project-building exercise, then return to it whenever you need help finding a tool or reviewing Copilot's work.
 
+> [!NOTE]
+> **Using the GitHub Copilot app?** Still complete this walkthrough. You use VS Code to open files, run terminal commands, and preview your work on both paths. For how Copilot Chat steps map to the app, see [Working in the Copilot app during the exercises](../docs/06-ai-tools-setup-copilot-app.md#working-in-the-copilot-app-during-the-exercises).
+
 ## Quick links
 
 - [Quick recovery reference](#quick-recovery-reference)
