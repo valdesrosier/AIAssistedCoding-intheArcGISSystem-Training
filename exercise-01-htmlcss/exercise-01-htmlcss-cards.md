@@ -7,6 +7,9 @@
 
 We'll design it first using `/grill-with-docs`, then build it.
 
+> [!TIP]
+> This follows Esri's **Ask, Plan, Code** workflow. `/grill-with-docs` covers Ask and Plan: Copilot looks things up and interviews you until the design is settled. `/implement` covers Code. Learn more in [The Ask, Plan, Code workflow](../docs/04-arcgis-agentic-developer-toolkit.md#the-ask-plan-code-workflow).
+
 > [!IMPORTANT]
 > After copilot has finished responding, you can review what files were created, deleted, or changed by expanding the **Files changed** section in the chat. You can also click on any file to see a diff of what was added or removed. If you don't like the changes, you can click **Undo** to undo them. If you are fine with the changes, you can click the blue **Keep** button.
 
@@ -50,74 +53,32 @@ We'll design it first using `/grill-with-docs`, then build it.
 
 ---
 
-## Step 2 — Install the skills into this project
+## Step 2 — Confirm your AI tools are ready
 
-Run these two commands, one at a time, in the terminal:
+You installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Val's skills **globally** during pre-work, so there is nothing to install in this project.
 
-### Command 1
+1. Open **Copilot Chat** using the chat box to the right of the search bar at the top of the VS Code window.
 
-```
-npx skills@latest add mattpocock/skills
-```
+2. Type a forward slash (`/`) in the chat input box. You should see skills such as `/grill-with-docs` and `/setup-matt-pocock-skills` in the list. Press `Esc` to close the list.
 
-> **Windows note:** If the command above returns an error, try:
->
-> `npx.cmd skills@latest add mattpocock/skills`
-
-1. Your keyboard strokes will be to paste the above then hit enter to run.
-
-2. If prompted with `Ok to proceed? (y)`, type `y` and hit `Enter`.
-
-3. When the skills load, press the spacebar on your keyboard to select all skills. All the empty dots in the terminal will turn green indicating they have been selected. Press `Enter` to continue.
-
-4. Matt Pocock is often adding new experimental skills, you can explore these as needed for future reference. There may also be additional questions for what you want to install. For this workflow, no need to install additional agents, so press `Enter` again.
-
-5. The setup defaults to `Project` - which installs in the current directory, press `Enter` to confirm.
-
-6. Press `Enter` to proceed with installation.
-
-7. If successful, you should see a message like this:
-
-   `Done! Review skills before use; they run with full agent permissions.`
-
-### Command 2
-
-```
-npx skills@latest add valdesrosier/arcgis-skills
-```
-
-> **Windows note:** If the command above returns an error, try:
->
-> `npx.cmd skills@latest add valdesrosier/arcgis-skills`
-
-1. As with `Command 1`, press the spacebar on your keyboard to select all ArcGIS Skills. All the empty dots in the terminal will turn green indicating they have been selected. Press `Enter` to continue.
-
-2. No need to install additional agents, so press `Enter` again.
-
-3. As before, the setup defaults to `Project` - which installs in the current directory, press `Enter` to confirm.
-
-4. Press `Enter` to proceed with installation.
-
-5. If successful, you should see a message like this:
-
-   `Done! Review skills before use; they run with full agent permissions.`
+3. If the skills are missing, or you want to confirm the Esri MCP server is connected, follow **Step 6: Verify your setup** in [Guide 05: Set up your AI tools in Visual Studio Code](../docs/05-ai-tools-setup-vscode.md#step-6-verify-your-setup).
 
 > [!NOTE]
-> You only install and set up the skills once per project.
+> **Using the GitHub Copilot app?** Start a session in your training repository with **Current checkout** and run the prompts from this exercise there. Use VS Code for the terminal and Live Preview. See [Working in the Copilot app during the exercises](../docs/06-ai-tools-setup-copilot-app.md#working-in-the-copilot-app-during-the-exercises).
 
 ---
 
 ## Step 3 — Setup your skills and start the design interview
 
-1. Open **Copilot Chat** using the chat box to the right of the search bar at the top of the Visual Studio window.
+1. In **Copilot Chat**, select **New Chat** (`+`).
 
-2. Ensure you are on "Agent" mode and select either **GPT 5.6 Sol** or **Opus 5** for the model.
+2. Ensure you are on "Agent" mode and select either **GPT-5.6 Sol** or **Claude Opus 5** for the model.
 
 3. When it's ready, start by typing a forward slash (`/`) to see the list of available skills. Select `/setup-matt-pocock-skills` from the list by arrowing up or down to highlight it and then press tab. You'll notice that the slash and text turns into a blue pill shape. This is normal for invoking a skill. You are able to type more context after the pill shape, but for now just hit `Enter` to run the skill.
    - You may be prompted at various times during the skill to allow access to your local files or to run `git` commands. Click **Allow** when prompted.
 
 > [!NOTE]
-> **What `/setup-matt-pocock-skills` does:** This is a one-time setup command for Matt's skills. It wires them into your project's workflow — it asks which **issue tracker** you use (GitHub, Linear, or local files), what **labels** you apply when triaging tickets, and where to **save the docs** the skills create (like `CONTEXT.md` and ADRs). It's what lets later skills publish tickets and save their paper trail in a consistent place. You run it once per project — we're running it here in the cloned repo, and exercises 2 and 3 reuse it.
+> **What `/setup-matt-pocock-skills` does:** This is a one-time setup command for Matt's skills. It wires them into your project's workflow — it asks which **issue tracker** you use (GitHub, GitLab, or local files), what **labels** you apply when triaging tickets, and where to **save the docs** the skills create (like `GLOSSARY.md` and ADRs). It's what lets later skills publish tickets and save their paper trail in a consistent place. The skills themselves are installed globally, but you run this setup once per project — we're running it here in the cloned repo, and exercise 2 reuses it. Exercise 3 runs it again because it uses a different folder.
 
 4. During the setup skill, if asked on the following (you can reply in the chat with natural language):
    - **Issue tracker:** choose GitHub
@@ -131,7 +92,7 @@ npx skills@latest add valdesrosier/arcgis-skills
 
 ## Step 4 — The prompt
 
-1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure your model is set to either **GPT 5.6 Sol** or **Opus 5**.
+1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure your model is set to either **GPT-5.6 Sol** or **Claude Opus 5**.
 
 2. Start by typing a forward slash (`/`) to see the list of available skills. Select `/grill-with-docs` from the list by arrowing up or down to highlight it and then press tab, but do not press enter yet.
 
@@ -140,7 +101,7 @@ npx skills@latest add valdesrosier/arcgis-skills
 ```
 I want to build a set of "glass" cards in plain HTML and CSS that I can add to an ArcGIS Hub site. The look I'm going for is glassmorphism: frosted, semi-transparent panels with a soft blur, a thin light border, and a gentle shadow, sitting on top of a background image.
 
-Before grilling me on design decisions, use the the arcgis-html-css skill and the arcgis-docs-lookup skill to look up anything you are not sure about for the overall design and approach.
+Before grilling me on design decisions, use the arcgis-html-css skill for what ArcGIS Hub allows in its HTML and CSS. Use the Esri MCP server for developer documentation, and the arcgis-docs-lookup skill if needed, to look up anything you are not sure about for the overall design and approach.
 
 Each card should have:
 - a title

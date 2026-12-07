@@ -13,6 +13,9 @@ This is a deeper developer topic, so you have a choose-your-own-adventure ahead.
 
 We'll design it first using `/grill-with-docs`, then build it.
 
+> [!NOTE]
+> These prompts ask Copilot to use the **Esri developer agent skills** and the **Esri MCP server for developer documentation** first, with Val's `js-sdk` skill as a supplement. You set these up in pre-work [Guide 05](../docs/05-ai-tools-setup-vscode.md) or [Guide 06](../docs/06-ai-tools-setup-copilot-app.md). For how they compare, see [How Val's skills differ from Esri's skills](../docs/04-arcgis-agentic-developer-toolkit.md#how-vals-skills-differ-from-esris-skills).
+
 > [!IMPORTANT]
 > After copilot has finished responding, you can review what files were created, deleted, or changed by expanding the **Files changed** section in the chat. You can also click on any file to see a diff of what was added or removed. If you don't like the changes, you can click **Undo** to undo them. If you are fine with the changes, you can click the blue **Keep** button.
 
@@ -23,7 +26,7 @@ We'll design it first using `/grill-with-docs`, then build it.
 ## Step 1a — The prompt - beginner workflow
 
 > [!IMPORTANT]
-> The prompt below uses a Client ID that requires an ArcGIS Online account in the [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html). If you don't have one, follow [pre-work document 05](../docs/05-create-arcgis-online-oauth-application.md) to create your own OAuth application in any ArcGIS Online org to use instead.
+> The prompt below uses a Client ID that requires an ArcGIS Online account in the [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html). If you don't have one, follow [pre-work guide 08](../docs/08-create-arcgis-online-oauth-application.md) to create your own OAuth application in any ArcGIS Online org to use instead.
 
 1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure your model is set to either **GPT-5.6 Sol** or **Claude Opus 5**.
 
@@ -49,7 +52,7 @@ serves http://localhost:5173, and the sign-in screen renders. Then stop and
 hand it to me with a short list of what I should check after I sign in.
 Do not simulate or fake a signed-in session.
 
-Before grilling me on design decisions, use the js-sdk skill and the arcgis-docs-lookup skill to look up specific elements you are not sure about. Cap web research at 5 minutes.
+Before grilling me on design decisions, use the build-with-arcgis-maps-sdk-for-javascript and follow-arcgis-authentication-patterns skills, and the Esri MCP server for developer documentation, to look up specific elements you are not sure about. Use the js-sdk skill to confirm the SDK version and APIs you choose. Cap web research at 5 minutes.
 
 Write all code and files for this project only inside the `exercise-02-javascriptsdk/` folder in this repo. Create it if it doesn't exist. Don't add or modify files anywhere else in the repo.
 ```
@@ -61,9 +64,9 @@ Write all code and files for this project only inside the `exercise-02-javascrip
 ## Step 1b — The prompt - advanced workflow
 
 > [!IMPORTANT]
-> The prompt below uses a Client ID that requires an ArcGIS Online account in the [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html). If you don't have one, follow [pre-work document 05](../docs/05-create-arcgis-online-oauth-application.md) to create your own OAuth application in any ArcGIS Online org to use instead.
+> The prompt below uses a Client ID that requires an ArcGIS Online account in the [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html). If you don't have one, follow [pre-work guide 08](../docs/08-create-arcgis-online-oauth-application.md) to create your own OAuth application in any ArcGIS Online org to use instead.
 
-1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure your model is set to either **GPT 5.6 Sol** or **Opus 5**.
+1. Open a new chat in the GitHub Copilot panel by selecting the `+` button at the top of the window. Ensure your model is set to either **GPT-5.6 Sol** or **Claude Opus 5**.
 
 2. Start by typing a forward slash (`/`) to see the list of available skills. Select `/grill-with-docs` from the list by arrowing up or down to highlight it and then press tab, but do not press enter yet.
 
@@ -80,7 +83,7 @@ I want to build a react web app using the ArcGIS Maps SDK for JavaScript and its
   - a custom agent that lets me add any layer from my ArcGIS organization to the map,
   - and another custom agent that lets me add any layer from the ArcGIS Living Atlas to the map.
 
-Before grilling me on design decisions, use the the js-sdk skill and the arcgis-docs-lookup skill to look up specific elements you are not sure about. Cap web research at 5 minutes.
+Before grilling me on design decisions, use the build-with-arcgis-maps-sdk-for-javascript and follow-arcgis-authentication-patterns skills, and the Esri MCP server for developer documentation, to look up specific elements you are not sure about, including the AI Components. Use the js-sdk skill to confirm the SDK version and APIs you choose. Cap web research at 5 minutes.
 
 Serve the app over HTTP at http://localhost:5173. This client ID only accepts redirect
 URLs beginning with http://localhost, so a plain-HTTP dev server (including the VS Code
@@ -160,7 +163,7 @@ You've built an example. Here's how to keep going once the workshop's over.
 
 The same workflow will work for other apps and maps. Be specific in your prompts and utilize the skills.
 
-If you didn't need to work through the OAuth workflow this time and used the provided Client ID, follow [pre-work document 05](../docs/05-create-arcgis-online-oauth-application.md) to learn more.
+If you didn't need to work through the OAuth workflow this time and used the provided Client ID, follow [pre-work guide 08](../docs/08-create-arcgis-online-oauth-application.md) to learn more.
 
 Once you've created the app and have an OAuth **Client ID**, you can ask the agent where to put it — usually an `.env.local` file or a config value. OAuth Client IDs are not secrets and are OK to share with the agent; API keys and client secrets are sensitive and should not be shared.
 
@@ -184,4 +187,4 @@ Once you've created the app and have an OAuth **Client ID**, you can ask the age
 - **Where you left off** — what's built and working so far.
 - **What's next** — the immediate next step.
 
-Open a fresh chat, tell your assistant to reference the new handoff document and the project, and the new session starts with a clean working space _and_ full context. If you also ran `/grill-with-docs`, a lot of this already lives in your `CONTEXT.md` and ADRs — the handoff doc is the lighter companion to those.
+Open a fresh chat, tell your assistant to reference the new handoff document and the project, and the new session starts with a clean working space _and_ full context. If you also ran `/grill-with-docs`, a lot of this already lives in your `GLOSSARY.md` and ADRs — the handoff doc is the lighter companion to those.
