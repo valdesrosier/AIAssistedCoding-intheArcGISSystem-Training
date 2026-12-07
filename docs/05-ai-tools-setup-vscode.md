@@ -280,4 +280,4 @@ Help troubleshoot my ArcGIS agentic developer toolkit setup. Check the MCP confi
 
 [Back to Quick links](#quick-links)
 
-Next: [Set up Experience Builder Developer Edition (optional)](07-experience-builder.md)
+Next: [Exercise 0A — VS Code and GitHub Copilot Chat](../exercise-00-development-environment/exercise-00a-vscode-setup.md)

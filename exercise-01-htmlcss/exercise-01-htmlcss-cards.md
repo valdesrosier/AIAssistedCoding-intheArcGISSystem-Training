@@ -1,7 +1,7 @@
 # Exercise 1 — ArcGIS Hub: Glass Cards (HTML / CSS)
 
 > 💡 **Tip:** Press `Ctrl+Shift+V` to view this file as a formatted preview (or `Cmd+Shift+V` on Mac).
-> New to VS Code? Keep [Exercise 0 — VS Code and GitHub Copilot setup](../exercise-00-vscode-setup/exercise-00-vscode-setup.md) open for reference.
+> New to these tools? Keep [Exercise 0A — VS Code and GitHub Copilot Chat](../exercise-00-development-environment/exercise-00a-vscode-setup.md) or [Exercise 0B — GitHub Copilot app](../exercise-00-development-environment/exercise-00b-copilot-app-setup.md) open for reference.
 
 **What you'll build:** a set of modern "glassmorphism" cards in HTML and CSS that you can drop into an ArcGIS Hub site — frosted, semi-transparent panels that sit over a background image or map. Be creative with this as you give your prompt design information and answer the assistant's questions.
 
@@ -64,7 +64,7 @@ You installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Va
 3. If the skills are missing, or you want to confirm the Esri MCP server is connected, follow **Step 6: Verify your setup** in [Guide 05: Set up your AI tools in Visual Studio Code](../docs/05-ai-tools-setup-vscode.md#step-6-verify-your-setup).
 
 > [!NOTE]
-> **Using the GitHub Copilot app?** Start a session in your training repository with **Current checkout** and run the prompts from this exercise there. Use VS Code for the terminal and Live Preview. See [Working in the Copilot app during the exercises](../docs/06-ai-tools-setup-copilot-app.md#working-in-the-copilot-app-during-the-exercises).
+> **Using the GitHub Copilot app?** Start a session in your training repository with **Current checkout** and run the prompts from this exercise there. Use VS Code for the terminal and Live Preview. See [How the exercises map to the Copilot app](../exercise-00-development-environment/exercise-00b-copilot-app-setup.md#how-the-exercises-map-to-the-copilot-app) in Exercise 0B.
 
 ---
 

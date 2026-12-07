@@ -323,4 +323,4 @@ Help troubleshoot my ArcGIS agentic developer toolkit setup. Check the MCP confi
 
 [Back to Quick links](#quick-links)
 
-Next: [Set up Experience Builder Developer Edition (optional)](07-experience-builder.md)
+Next: [Exercise 0B — GitHub Copilot app](../exercise-00-development-environment/exercise-00b-copilot-app-setup.md)

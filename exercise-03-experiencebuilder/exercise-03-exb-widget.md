@@ -1,7 +1,7 @@
 # Exercise 3 — Experience Builder: Radar Chart Widget
 
 > 💡 **Tip:** Press `Ctrl+Shift+V` to view this file as a formatted preview (or `Cmd+Shift+V` on Mac).
-> New to VS Code? Keep [Exercise 0 — VS Code and GitHub Copilot setup](../exercise-00-vscode-setup/exercise-00-vscode-setup.md) open for reference.
+> New to these tools? Keep [Exercise 0A — VS Code and GitHub Copilot Chat](../exercise-00-development-environment/exercise-00a-vscode-setup.md) or [Exercise 0B — GitHub Copilot app](../exercise-00-development-environment/exercise-00b-copilot-app-setup.md) open for reference.
 
 This exercise is optional to complete. Valerie will demonstrate the workflow. Feel free to follow along in your own VS Code instance using the guide. If you would like to work through this exercise after the training, here is a [video walkthrough](https://www.youtube.com/watch?v=NuxNCvL0UUA).
 

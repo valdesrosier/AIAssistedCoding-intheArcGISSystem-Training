@@ -27,7 +27,9 @@ Complete the guides in order:
 4. [Learn about the ArcGIS agentic developer toolkit and agent skills](docs/04-arcgis-agentic-developer-toolkit.md)
 5. Set up your AI tools. Choose **one** path:
    - [Guide 05: Set up your AI tools in Visual Studio Code](docs/05-ai-tools-setup-vscode.md) - Use Copilot Chat inside VS Code. The exercises are written for this path.
-   - [Guide 06: Set up your AI tools in the GitHub Copilot app](docs/06-ai-tools-setup-copilot-app.md) - Use the GitHub Copilot desktop app for agent sessions, alongside VS Code.
+   - [Guide 06: Set up your AI tools in the GitHub Copilot app](docs/06-ai-tools-setup-copilot-app.md) - Use the GitHub Copilot desktop app for agent sessions, alongside VS Code.. Practice in your development environment. Complete the walkthrough for the path you chose:
+   - [Exercise 0A: VS Code and GitHub Copilot Chat](exercise-00-development-environment/exercise-00a-vscode-setup.md) - Everyone completes sections 1 and 2. VS Code path participants complete all of it.
+   - [Exercise 0B: GitHub Copilot app](exercise-00-development-environment/exercise-00b-copilot-app-setup.md) - For GitHub Copilot app path participants.
 
 > [!NOTE]
 > Both paths install the same tools: the Esri MCP server for developer documentation, the Esri developer agent skills, Matt Pocock's skills, and Val's skills. They install **globally**, so you only set them up once per computer, not once per exercise.

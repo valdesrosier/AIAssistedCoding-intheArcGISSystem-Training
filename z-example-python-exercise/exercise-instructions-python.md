@@ -60,7 +60,7 @@ You installed the ArcGIS agentic developer toolkit, Matt Pocock's skills, and Va
 3. If the skills are missing, or you want to confirm the Esri MCP server is connected, follow **Step 6: Verify your setup** in [Guide 05: Set up your AI tools in Visual Studio Code](../docs/05-ai-tools-setup-vscode.md#step-6-verify-your-setup).
 
 > [!NOTE]
-> **Using the GitHub Copilot app?** Start a session in your training repository with **Current checkout** and run the prompts from this exercise there. See [Working in the Copilot app during the exercises](../docs/06-ai-tools-setup-copilot-app.md#working-in-the-copilot-app-during-the-exercises).
+> **Using the GitHub Copilot app?** Start a session in your training repository with **Current checkout** and run the prompts from this exercise there. See [How the exercises map to the Copilot app](../exercise-00-development-environment/exercise-00b-copilot-app-setup.md#how-the-exercises-map-to-the-copilot-app) in Exercise 0B.
 
 ---
 ## Step 3 — Setup your skills and start the design interview
