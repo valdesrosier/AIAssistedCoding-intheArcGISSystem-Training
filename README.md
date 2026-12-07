@@ -22,14 +22,17 @@ This workshop uses the [ArcGIS agentic developer toolkit](https://developers.arc
 Complete the guides in order:
 
 1. [Set up GitHub, Copilot access, Visual Studio Code, and Git](docs/01-github-copilot-vscode-and-git.md)
-2. [Configure Visual Studio Code and clone the training repository](docs/02-visual-studio-code.md)
+2. [Choose your coding interface and clone the training repository](docs/02-coding-interface-and-repository.md) - Work in **VS Code** with Copilot Chat or in the **GitHub Copilot app**. You can use both.
 3. [Install the development tools](docs/03-development-tools.md)
 4. [Learn about the ArcGIS agentic developer toolkit and agent skills](docs/04-arcgis-agentic-developer-toolkit.md)
-5. Set up your AI tools. Choose **one** path:
-   - [Guide 05: Set up your AI tools in Visual Studio Code](docs/05-ai-tools-setup-vscode.md) - Use Copilot Chat inside VS Code. The exercises are written for this path.
-   - [Guide 06: Set up your AI tools in the GitHub Copilot app](docs/06-ai-tools-setup-copilot-app.md) - Use the GitHub Copilot desktop app for agent sessions, alongside VS Code.. Practice in your development environment. Complete the walkthrough for the path you chose:
-   - [Exercise 0A: VS Code and GitHub Copilot Chat](exercise-00-development-environment/exercise-00a-vscode-setup.md) - Everyone completes sections 1 and 2. VS Code path participants complete all of it.
+5. Set up your AI tools. Choose the path for the interface you picked in Guide 02, or complete both:
+   - [Guide 05: Set up your AI tools in Visual Studio Code](docs/05-ai-tools-setup-vscode.md) - Use Copilot Chat inside VS Code.
+   - [Guide 06: Set up your AI tools in the GitHub Copilot app](docs/06-ai-tools-setup-copilot-app.md) - Use the GitHub Copilot desktop app for agent sessions.
+6. Practice in your development environment. Complete the walkthrough for the path you chose:
+   - [Exercise 0A: VS Code and GitHub Copilot Chat](exercise-00-development-environment/exercise-00a-vscode-setup.md) - For VS Code path participants.
    - [Exercise 0B: GitHub Copilot app](exercise-00-development-environment/exercise-00b-copilot-app-setup.md) - For GitHub Copilot app path participants.
+
+Every exercise has instructions for both VS Code and the GitHub Copilot app.
 
 > [!NOTE]
 > Both paths install the same tools: the Esri MCP server for developer documentation, the Esri developer agent skills, Matt Pocock's skills, and Val's skills. They install **globally**, so you only set them up once per computer, not once per exercise.

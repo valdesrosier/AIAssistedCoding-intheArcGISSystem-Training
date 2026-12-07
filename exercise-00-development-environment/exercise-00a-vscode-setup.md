@@ -9,7 +9,7 @@
 Complete this quick walkthrough before the first project-building exercise, then return to it whenever you need help finding a tool or reviewing Copilot's work.
 
 > [!NOTE]
-> **Using the GitHub Copilot app?** Complete [Exercise 0B — GitHub Copilot app](exercise-00b-copilot-app-setup.md) as well. You still use VS Code to open files and preview your work, so sections 1, 2, and 6 of this walkthrough apply to you too.
+> **Using the GitHub Copilot app?** Complete [Exercise 0B — GitHub Copilot app](exercise-00b-copilot-app-setup.md) instead. If you also plan to keep VS Code open to browse files, sections 1, 2, and 6 of this walkthrough are useful too.
 
 ## Quick links
 

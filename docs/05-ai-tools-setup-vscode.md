@@ -24,7 +24,7 @@ In this guide, you will connect Copilot in VS Code to the ArcGIS agentic develop
 Make sure you have completed:
 
 - [Guide 01](01-github-copilot-vscode-and-git.md): GitHub account, Copilot access, VS Code, and Git
-- [Guide 02](02-visual-studio-code.md): VS Code extensions, Copilot sign-in, and your cloned training repository
+- [Guide 02](02-coding-interface-and-repository.md): VS Code extensions, Copilot sign-in, and your cloned training repository
 - [Guide 03](03-development-tools.md): Node.js. The skills installer needs **Node.js 22.20.0 or later**, and the workshop version (24.19.0) meets that requirement.
 
 > [!IMPORTANT]

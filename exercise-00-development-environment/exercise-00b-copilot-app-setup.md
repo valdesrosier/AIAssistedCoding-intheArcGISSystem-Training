@@ -8,8 +8,8 @@
 
 Complete this walkthrough if you chose the GitHub Copilot app path in [Guide 06: Set up your AI tools in the GitHub Copilot app](../docs/06-ai-tools-setup-copilot-app.md). Return to it whenever you need help finding a tool or reviewing Copilot's work.
 
-> [!IMPORTANT]
-> You still use **VS Code** on this path to open files and preview your work with Live Server. Complete sections 1 and 2 of [Exercise 0A — VS Code and GitHub Copilot Chat](exercise-00a-vscode-setup.md) first.
+> [!TIP]
+> You can complete the whole workshop in the Copilot app. If you also set up **VS Code**, you can keep it open on the same folder to browse files. Sections 1 and 2 of [Exercise 0A — VS Code and GitHub Copilot Chat](exercise-00a-vscode-setup.md) show you how.
 
 ## Quick links
 
@@ -58,7 +58,7 @@ Complete this walkthrough if you chose the GitHub Copilot app path in [Guide 06:
 > - Red lines were removed.
 > - If you do not want a change, tell Copilot in the prompt box, for example: `Undo your last change to index.html.`
 >
-> With **Current checkout**, Copilot's edits are saved to the same files you have open in VS Code. Review the diff, then test the result in the browser or with the command given in the exercise.
+> With **Current checkout**, Copilot's edits are saved directly to your training repository folder. If you have VS Code open on that folder, you see them there too. Review the diff, then test the result in the browser or with the command given in the exercise.
 
 <!--
 SCREENSHOT TODO: Reviewing a diff in the Copilot app
@@ -108,8 +108,8 @@ At the start of each exercise:
 
    | Option          | Choose                                  | Why                                                                                                      |
    | --------------- | --------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-   | **Environment** | **This computer**                       | The exercises use files, Node.js, and Live Server on your computer.                                      |
-   | **Workspace**   | **Current checkout**                    | Copilot edits the same folder you have open in VS Code. **New worktree** creates a separate copy.        |
+   | **Environment** | **This computer**                       | The exercises use files, Node.js, and local web servers on your computer.                                |
+   | **Workspace**   | **Current checkout**                    | Copilot edits your training repository folder directly. **New worktree** creates a separate copy.        |
    | **Mode**        | **Interactive**                         | You and Copilot work together. Use **Plan** when you want Copilot to plan before it changes files.       |
    | **Model**       | **GPT-5.6 Sol** or **Claude Opus 5**    | These are the models we use in the workshop.                                                             |
 
@@ -238,12 +238,12 @@ Alt text: The skills list in the GitHub Copilot app opened by typing a forward s
 
 ## 6. Run commands and preview your work
 
-The app has its own terminal and browser panels, so you can run commands and preview pages next to your session. The exercises are written for VS Code, so you can also use the VS Code integrated terminal and Live Server. Both work on the same files when your session uses **Current checkout**.
+The app has its own terminal and browser panels, so you can run commands and preview pages next to your session. If you also use VS Code, you can use its integrated terminal and the Live Preview extension instead. Both work on the same files when your session uses **Current checkout**.
 
 | Task                                        | In the Copilot app                                                       | In VS Code                                                             |
 | ------------------------------------------- | ------------------------------------------------------------------------ | ---------------------------------------------------------------------- |
 | Run a command such as `npm install`         | Open a terminal from the session's side panel.                           | Select **Terminal > New Terminal**.                                    |
-| Preview a web page                          | Open the browser panel and enter the local URL.                          | Right-click the HTML file and select **Open with Live Server**.        |
+| Preview a web page                          | Ask Copilot to start a local web server, then open the URL in the browser panel. | Open the HTML file and run **Live Preview: Show Preview**.     |
 | Ask Copilot to run a command                | Ask in the prompt box, then review and approve the command.              | Ask in Copilot Chat, then select **Allow** or **Skip**.                |
 
 ### Try it
@@ -273,9 +273,9 @@ Alt text: The terminal panel in the GitHub Copilot app showing git status and th
 
 ## How the exercises map to the Copilot app
 
-The exercises are written for Copilot Chat in VS Code. When an exercise says to do something in Copilot Chat, do this instead:
+Each exercise has **In VS Code** and **In the GitHub Copilot app** instructions wherever the two differ. If you see a VS Code term elsewhere, such as in a tip or a teammate's notes, use this table to do the same thing in the app:
 
-| In the exercise, when it says to...      | In the GitHub Copilot app, do this                                                                          |
+| In VS Code, you...                       | In the GitHub Copilot app, do this                                                                          |
 | ---------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | Open a **New Chat**                      | Start a new session in your training repository with **Current checkout** (see section 2).                  |
 | Use **Agent** mode                       | Use **Interactive** mode. Use **Plan** mode when you want Copilot to plan before it changes files.          |
@@ -284,7 +284,7 @@ The exercises are written for Copilot Chat in VS Code. When an exercise says to 
 | Attach a file                            | Type `@` in the prompt box and choose the file.                                                             |
 | Select **Allow** or **Skip**             | Approve or deny the tool request.                                                                           |
 | Expand **Files changed**                 | Open the **Changes** panel.                                                                                 |
-| Open the terminal or Live Server         | Use the app's terminal or browser panel, or use VS Code (see section 6).                                    |
+| Open the terminal or Live Preview        | Use the app's terminal or browser panel (see section 6).                                                    |
 
 For more detail, see GitHub's [Working with agent sessions in the GitHub Copilot app](https://docs.github.com/copilot/how-tos/github-copilot-app/agent-sessions).
 

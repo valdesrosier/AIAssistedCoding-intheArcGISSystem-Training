@@ -3,7 +3,7 @@
 > 💡 **Tip:** Press `Ctrl+Shift+V` to view this file as a formatted preview (or `Cmd+Shift+V` on Mac).
 > New to these tools? Keep [Exercise 0A — VS Code and GitHub Copilot Chat](../exercise-00-development-environment/exercise-00a-vscode-setup.md) or [Exercise 0B — GitHub Copilot app](../exercise-00-development-environment/exercise-00b-copilot-app-setup.md) open for reference.
 
-This exercise is optional to complete. Valerie will demonstrate the workflow. Feel free to follow along in your own VS Code instance using the guide. If you would like to work through this exercise after the training, here is a [video walkthrough](https://www.youtube.com/watch?v=NuxNCvL0UUA).
+This exercise is optional to complete. Valerie will demonstrate the workflow. Feel free to follow along in VS Code or the GitHub Copilot app using the guide. If you would like to work through this exercise after the training, here is a [video walkthrough](https://www.youtube.com/watch?v=NuxNCvL0UUA).
 
 **What you'll build:** a custom ArcGIS Experience Builder widget that draws a radar (spider) chart from a configured feature layer, with a rich settings panel.
 
@@ -13,20 +13,24 @@ We'll design it first using `/grill-with-docs`, then build it.
 
 ---
 
-## Step 1 — Open your Experience Builder Folder in VS Code
+## Step 1 — Open your Experience Builder folder
 
-We'll be using a different VS Code workspace for this exercise, so you can save your edits from Exercises 1-3.
+We'll be using a different folder for this exercise, so you can save your edits from Exercises 1-3.
+
+You'll work inside the Experience Builder Developer Edition folder you downloaded and unzipped in the pre-work. Find where you unzipped the Experience Builder 1.20 files. In this example it's:
+`C:\dev\arcgis-experience-builder-1.20`
+
+### In VS Code
 
 Open a new window of VS Code so you can keep these instructions open. In VS Code: **File → New Window**
 
-You'll work inside the Experience Builder Developer Edition folder you downloaded and unzipped in the pre-work.
+1. In VS Code: **File → Open Folder** and open that Experience Builder folder.
 
-1. Find where you unzipped the Experience Builder 1.20 files. In this example it's:
-   `C:\dev\arcgis-experience-builder-1.20`
+2. Open a terminal inside VS Code: **Terminal → New Terminal** (or `` Ctrl+` ``).
 
-2. In VS Code: **File → Open Folder** and open that Experience Builder folder.
+### In the GitHub Copilot app
 
-3. Open a terminal inside VS Code: **Terminal → New Terminal** (or `` Ctrl+` ``).
+1. Click **+** next to **Sessions** > **Open local folder** and select that Experience Builder folder. You'll start sessions in this folder in the next steps, and use a session's terminal panel to run Experience Builder in Step 6.
 
 ---
 
@@ -34,29 +38,44 @@ You'll work inside the Experience Builder Developer Edition folder you downloade
 
 Even though this is a new folder, you don't need to install anything. The skills you installed during pre-work are **global**, so they follow you into every folder you open.
 
+### In VS Code
+
 1. Open **Copilot Chat** using the chat box to the right of the search bar at the top of the VS Code window.
 
 2. Type a forward slash (`/`) in the chat input box. You should see `/setup-matt-pocock-skills`, `/grill-with-docs`, and `/exb-widget` in the list. Press `Esc` to close the list.
 
 3. If the skills are missing, follow **Step 6: Verify your setup** in [Guide 05: Set up your AI tools in Visual Studio Code](../docs/05-ai-tools-setup-vscode.md#step-6-verify-your-setup).
 
-> [!NOTE]
-> **Using the GitHub Copilot app?** Add your Experience Builder folder with **+** next to **Sessions** > **Open local folder**, then start a session in it with **Current checkout**. Keep using VS Code for the terminals that run Experience Builder.
+### In the GitHub Copilot app
+
+1. Start a session in the Experience Builder folder with **This computer** and **Current checkout**, then type a forward slash (`/`) in the session's prompt box. You should see `/setup-matt-pocock-skills`, `/grill-with-docs`, and `/exb-widget` in the list. Press `Esc` to close the list.
+
+2. If the skills are missing, check **Customize** > **Installed** or **Skills**, then follow **Step 7** in [Guide 06: Set up your AI tools in the GitHub Copilot app](../docs/06-ai-tools-setup-copilot-app.md#step-7-start-a-session-and-verify-your-setup).
 
 ---
 ## Step 3 — Setup your skills and start the design interview
+
+### In VS Code
 
 1. In **Copilot Chat**, select **New Chat** (`+`).
 
 2. Ensure you are on "Agent" mode and select either **GPT-5.6 Sol** or **Claude Opus 5** for the model.
 
-3. When it's ready, start by typing a forward slash (`/`) to see the list of available skills. Select `/setup-matt-pocock-skills` from the list by arrowing up or down to highlight it and then press tab. You'll notice that the slash and text turns into a blue pill shape. This is normal for invoking a skill. You are able to type more context after the pill shape, but for now just hit `Enter` to run the skill.
-   - You may be prompted at various times during the skill to allow access to your local files or to run `git` commands. Click **Allow** when prompted.
+### In the GitHub Copilot app
+
+1. Click **+** next to **Sessions** and start a session in your Experience Builder folder with **This computer**, **Current checkout**, and **Interactive** mode.
+
+2. Select either **GPT-5.6 Sol** or **Claude Opus 5** for the model. Keep tool permissions on **Ask every time**.
+
+### Run the setup skill
+
+1. When it's ready, start by typing a forward slash (`/`) to see the list of available skills. Select `/setup-matt-pocock-skills` from the list by arrowing up or down to highlight it and then press tab. In VS Code, you'll notice that the slash and text turns into a blue pill shape. This is normal for invoking a skill. You are able to type more context after the skill name, but for now just hit `Enter` to run the skill.
+   - You may be prompted at various times during the skill to allow access to your local files or to run `git` commands. Click **Allow** in VS Code, or approve the request in the GitHub Copilot app.
 
    > [!NOTE]
    > **What `/setup-matt-pocock-skills` does:** This is a one-time setup command for Matt's skills. It wires them into your project's workflow — it asks which **issue tracker** you use (GitHub, GitLab, or local files), what **labels** you apply when triaging tickets, and where to **save the docs** the skills create (like `GLOSSARY.md` and ADRs). It's what lets later skills publish tickets and save their paper trail in a consistent place. You run it once per project. The Experience Builder folder is a new project, so we run it again here and use local markdown files as the issue tracker.
 
-4. During the setup skill, if asked on the following (you can reply in the chat with natural language):
+2. During the setup skill, if asked on the following (you can reply in the chat with natural language):
    - **Issue tracker:** choose local markdown
    - **Labels:** choose to keep the defaults
    - **Domain Docs :** choose to create AGENTS.md
@@ -72,7 +91,7 @@ Even though this is a new folder, you don't need to install anything. The skills
 
 1. Start by typing a forward slash (`/`) to see the list of available skills. Select `/grill-with-docs` from the list by arrowing up or down to highlight it and then press tab, but do not press enter yet.
 
-2. Paste the prompt below after the pill shape.
+2. Paste the prompt below after the skill name.
 
 ```
 I'd like to build an ArcGIS Experience Builder custom widget that is a radar chart (spider chart). I am using Experience Builder developer edition version 1.20 and will deploy it on ArcGIS Enterprise 12.1.
@@ -113,7 +132,10 @@ Ask me about anything ambiguous before we settle the design.
    - Example: "q1: agreed, q2: explain in less technical terms, q3-6: agreed, q7: yes but add ..."
 
    > [!NOTE]
-   > Copilot may ask your approval to run commands during the course of a response. Be sure to review the **command summary** beneath the code preview to see what commands it wants to run. If you approve, click **Allow**. If you don't, click **Skip** and ask the model to clarify or change its approach.
+   > Copilot may ask your approval to run commands during the course of a response. Be sure to review the **command summary** to see what commands it wants to run.
+   >
+   > - **In VS Code:** the command summary is beneath the code preview. If you approve, click **Allow**. If you don't, click **Skip** and ask the model to clarify or change its approach.
+   > - **In the GitHub Copilot app:** approve the tool request if it matches the task. If it doesn't, deny it and ask the model to clarify or change its approach.
 
    ![Command approval from copilot](../docs/assets/copilot-chat-run-command-approval.jpg)
 
@@ -127,7 +149,7 @@ Ask me about anything ambiguous before we settle the design.
 
 The Server service is responsible for running the builder interface of developer edition of Experience Builder. The server service must be running in order to see your changes in the builder interface.
 
-1. Open a command prompt or terminal window.
+1. Open a command prompt or terminal window. In the GitHub Copilot app, you can use the terminal panel in a session in your Experience Builder folder.
 
 2. Within the terminal, browse to the server directory of the Experience Builder files that you unzipped in the steps above:
 
@@ -150,11 +172,15 @@ npm start
 > [!NOTE]
 > Starting with version 1.21, you must use pnpm to install dependencies. If you run npm ci or npm i with version 1.21 or newer, you will see an error. See the [Experience Builder Developer Edition install guide](https://developers.arcgis.com/experience-builder/guide/install-guide/) for more information if you're developing using the more recent versions in the future.
 
-5. Leave this power shell or terminal open to keep it running.
+4. Leave this power shell or terminal open to keep it running.
 
 ### Install the Client Service
 
 The Client service is responsible for running the webpack server, which is used to bundle and load your custom widgets and themes. The client service must be running in order to see your changes in the builder interface.
+
+Open a second terminal in your unzipped Experience Builder folder. Use the steps for your coding interface.
+
+#### In VS Code
 
 1. Open VS Code in a New Window.
 
@@ -162,13 +188,25 @@ The Client service is responsible for running the webpack server, which is used 
 
 3. Open a terminal inside VS Code: **Terminal → New Terminal** (or `` Ctrl+` ``).
 
-4. Within the terminal, browse to the `/client` directory of the Experience Builder files that you unzipped in the previous section using the `cd` command.
+#### In the GitHub Copilot app or a standalone terminal
+
+1. Open a second terminal panel in your Experience Builder session in the GitHub Copilot app, or open a new PowerShell window (or Terminal on macOS).
+
+2. Use the `cd` command to go to the folder location of your unzipped Experience Builder files. For example:
+
+   ```powershell
+   cd C:\dev\arcgis-experience-builder-1.20
+   ```
+
+#### Start the Client Service
+
+1. Within the terminal, browse to the `/client` directory of the Experience Builder files that you unzipped in the previous section using the `cd` command.
 
 ```powershell
 cd client
 ```
 
-5. Run the following commands (If you had the privileges error from installing the server service, run `npm.cmd ci` and `npm.cmd start` as well):
+2. Run the following commands (If you had the privileges error from installing the server service, run `npm.cmd ci` and `npm.cmd start` as well):
 
 ```powershell
 npm ci
@@ -188,7 +226,7 @@ npm start
 
 ### Test your new widget
 
-1. **Open your browser** at:
+1. **Open your web browser** (not the GitHub Copilot app's browser panel, since Experience Builder uses a self-signed certificate) at:
 
 ```
    https://localhost:3001

@@ -29,11 +29,14 @@ You can log in at [github.com](https://github.com) and see your profile. You are
 2. Submit the request with your Esri credentials.
 3. Watch for a confirmation that access has been granted.
 
-You do not need to wait for approval before continuing. You will need approved access when you [sign in to Copilot in VS Code](02-visual-studio-code.md#step-3-sign-in-to-github-copilot).
+You do not need to wait for approval before continuing. You will need approved access when you [sign in to Copilot in VS Code or the GitHub Copilot app](02-coding-interface-and-repository.md#step-1-choose-your-coding-interface).
 
 ## Step 3: Install Visual Studio Code
 
-Visual Studio Code (VS Code) is the free editor you will use to write code and work with Copilot.
+Visual Studio Code (VS Code) is a free editor for writing code and working with Copilot.
+
+> [!NOTE]
+> If you plan to use the **GitHub Copilot app** instead of VS Code, VS Code is optional but recommended. It is a convenient way to browse and edit the files Copilot creates, and Step 4 sets it as Git's default editor. You will choose your coding interface in [Guide 02](02-coding-interface-and-repository.md).
 
 1. Go to the [VS Code download page](https://code.visualstudio.com/download) and download the installer for your operating system.
 
@@ -71,4 +74,4 @@ Git tracks changes to code and communicates with GitHub.
    git --version
    ```
 
-Next: [Set up Visual Studio Code](02-visual-studio-code.md)
+Next: [Set up your coding interface and clone the training repository](02-coding-interface-and-repository.md)
