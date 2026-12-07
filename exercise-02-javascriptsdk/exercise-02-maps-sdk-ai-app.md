@@ -22,7 +22,7 @@ Both workflows build an app that signs you in to ArcGIS Online through an OAuth 
 
 | Your account                                                                                                    | Sign in with                            | Client ID                                                                                                 |
 | --------------------------------------------------------------------------------------------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **You have** an [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html) account       | Your Esri Federal ArcGIS Online account | Use the Client ID already in the prompts: `AzFiycVu64TjjLrG`.                                             |
+| **You have** an [Esri Federal Organization](https://esrifederal.maps.arcgis.com/home/index.html) account        | Your Esri Federal ArcGIS Online account | Use the Client ID already in the prompts: `AzFiycVu64TjjLrG`.                                             |
 | **You don't have** an Esri Federal account                                                                      | Your own ArcGIS Online account          | Create your own Client ID with [pre-work Guide 08](../docs/08-create-arcgis-online-oauth-application.md). |
 
 If you don't have an Esri Federal account:
